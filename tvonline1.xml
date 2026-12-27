@@ -1,639 +1,733 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="A Ilha Recordtv • FHD" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="TV ABERTA",A Ilha Recordtv • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374377.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="A Ilha Recordtv • HD" tvg-logo="https://i.ibb.co/bNbC6Rw/HD.png" group-title="TV ABERTA",A Ilha Recordtv • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374378.ts
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="Agro Brasil • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYWwlD9JvAG82o24KHy1YfU.png" group-title="TV ABERTA",Agro Brasil • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374375.ts
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="Agro Brasil • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYWwlD9JvAG82o24KHy1YfU.png" group-title="TV ABERTA",Agro Brasil • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374376.ts
-#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-name="CANAL BRASIL HD [ALT]" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="TV ABERTA",CANAL BRASIL HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435740.ts
-#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-name="CANAL BRASIL SD" tvg-logo="https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png" group-title="TV ABERTA",CANAL BRASIL SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435864.ts
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal DO Boi • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqX60AS_AUJjH-82olrQwZ2Cirn-V9hC3_-MHryXq3HTB.png" group-title="TV ABERTA",Canal DO Boi • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374403.ts
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal DO Boi • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqX60AS_AUJjH-82olrQwZ2Cirn-V9hC3_-MHryXq3HTB.png" group-title="TV ABERTA",Canal DO Boi • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374404.ts
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural • FHD" tvg-logo="http://anconectlink2.fun:80/images/kuKYZgJYWEmIZBbC7_sY30rlRVY0JEv77oH0vGY7jlpa_RElz64Jt7fxDL54RgvfQjDGL0sJdwuyzIVRRo_OqXIvs1PaFASxq-MY4iey9Kc.png" group-title="TV ABERTA",Canal Rural • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374405.ts
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural • HD" tvg-logo="http://anconectlink2.fun:80/images/kuKYZgJYWEmIZBbC7_sY30rlRVY0JEv77oH0vGY7jlpa_RElz64Jt7fxDL54RgvfQjDGL0sJdwuyzIVRRo_OqXIvs1PaFASxq-MY4iey9Kc.png" group-title="TV ABERTA",Canal Rural • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374406.ts
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="CANAL RURAL SD" tvg-logo="http://anconectlink2.fun:80/images/kuKYZgJYWEmIZBbC7_sY30rlRVY0JEv77oH0vGY7jlpa_RElz64Jt7fxDL54RgvfQjDGL0sJdwuyzIVRRo_OqXIvs1PaFASxq-MY4iey9Kc.png" group-title="TV ABERTA",CANAL RURAL SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435865.ts
-#EXTINF:-1 tvg-id="br#futura-hd" tvg-name="Futura • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqfWVPvZ_Hx3Ptb9NK0F1zoVZA781WacxQ--sjaLR-2V2.png" group-title="TV ABERTA",Futura • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374409.ts
-#EXTINF:-1 tvg-id="br#futura-hd" tvg-name="Futura • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqfWVPvZ_Hx3Ptb9NK0F1zoVZA781WacxQ--sjaLR-2V2.png" group-title="TV ABERTA",Futura • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374410.ts
-#EXTINF:-1 tvg-id="br#futura-hd" tvg-name="FUTURA SD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqfWVPvZ_Hx3Ptb9NK0F1zoVZA781WacxQ--sjaLR-2V2.png" group-title="TV ABERTA",FUTURA SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435891.ts
-#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas • FHD" tvg-logo="http://anconectlink2.fun:80/images/AzSlQc8KB0Qh48--1oFJLIXgeFo2gl9mtzyopu7_0blfPM4ofungrpDC0PFrGMX7pFcOzjEhwZyOgXd92f2HCaCP06mdZ9rioGdAaOLNCw0.jpg" group-title="TV ABERTA",Rede Minas • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374467.ts
-#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas • HD" tvg-logo="http://anconectlink2.fun:80/images/AzSlQc8KB0Qh48--1oFJLIXgeFo2gl9mtzyopu7_0blfPM4ofungrpDC0PFrGMX7pFcOzjEhwZyOgXd92f2HCaCP06mdZ9rioGdAaOLNCw0.jpg" group-title="TV ABERTA",Rede Minas • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374468.ts
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYYo5svW8y8FW_dJJ_ByrshvNzr5sS4MomTWKFxx4L4QZdmkbYFvbbpcGF4zVcaw-w.png" group-title="TV ABERTA",Rede TV • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374469.ts
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYYo5svW8y8FW_dJJ_ByrshvNzr5sS4MomTWKFxx4L4QZdmkbYFvbbpcGF4zVcaw-w.png" group-title="TV ABERTA",Rede TV • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374470.ts
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV HD [ALT]" tvg-logo="https://i.ibb.co/4Jvz1B0/Logotipo-da-Rede-TV.png" group-title="TV ABERTA",REDE TV HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435826.ts
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV SD" tvg-logo="https://i.ibb.co/4Jvz1B0/Logotipo-da-Rede-TV.png" group-title="TV ABERTA",REDE TV SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435955.ts
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqSkSXtWSFkfPWZ-439UWSbQ32V93cvIMEdIduzLi0Pby.png" group-title="TV ABERTA",Terra Viva • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374471.ts
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqSkSXtWSFkfPWZ-439UWSbQ32V93cvIMEdIduzLi0Pby.png" group-title="TV ABERTA",Terra Viva • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374472.ts
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYCqTggebqBkS82_NEAvJDtzZpch0WJUUhfDII6xAbCm.png" group-title="TV ABERTA",TV Brasil • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374475.ts
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqYCqTggebqBkS82_NEAvJDtzZpch0WJUUhfDII6xAbCm.png" group-title="TV ABERTA",TV Brasil • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374476.ts
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqeu2k3G2SbtTr1L_P9cAZfuasOYbGvPJyxNrMdZv0vXM.png" group-title="TV ABERTA",TV Camara • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374479.ts
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqeu2k3G2SbtTr1L_P9cAZfuasOYbGvPJyxNrMdZv0vXM.png" group-title="TV ABERTA",TV Camara • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374480.ts
-#EXTINF:-1 tvg-id="TVCulturaNacional.br" tvg-name="TV Cultura • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqaVawc4pSCuB5IdspuWvpqadcdlhXA7mzROfiBRHzUFf.png" group-title="TV ABERTA",TV Cultura • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374481.ts
-#EXTINF:-1 tvg-id="TVCulturaNacional.br" tvg-name="TV Cultura • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqaVawc4pSCuB5IdspuWvpqadcdlhXA7mzROfiBRHzUFf.png" group-title="TV ABERTA",TV Cultura • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374482.ts
-#EXTINF:-1 tvg-id="TVDiario.br" tvg-name="TV Diario • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqSHteQlPoDFjrWG4bYFfLfelQ5WFp-s-W9UFZ1zwSRWH.png" group-title="TV ABERTA",TV Diario • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374483.ts
-#EXTINF:-1 tvg-id="TVDiario.br" tvg-name="TV Diario • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqSHteQlPoDFjrWG4bYFfLfelQ5WFp-s-W9UFZ1zwSRWH.png" group-title="TV ABERTA",TV Diario • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374484.ts
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica • FHD" tvg-logo="https://i.ibb.co/TB97MP2N/tv-justi-a.png" group-title="TV ABERTA",TV Justica • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374485.ts
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica • HD" tvg-logo="https://i.ibb.co/TB97MP2N/tv-justi-a.png" group-title="TV ABERTA",TV Justica • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374486.ts
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado • FHD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqbquLM9toIqP0CxE_hUjA3BgAc8B7RWXvvQP617Y7wvY.png" group-title="TV ABERTA",TV Senado • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374487.ts
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado • HD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqbquLM9toIqP0CxE_hUjA3BgAc8B7RWXvvQP617Y7wvY.png" group-title="TV ABERTA",TV Senado • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374488.ts
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV SENADO SD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqbquLM9toIqP0CxE_hUjA3BgAc8B7RWXvvQP617Y7wvY.png" group-title="TV ABERTA",TV SENADO SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435981.ts
-#EXTINF:-1 tvg-id="br#band-bahia-hd" tvg-name="BAND BAHIA FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND BAHIA FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441514.ts
-#EXTINF:-1 tvg-id="br#band-bahia-hd" tvg-name="BAND BAHIA HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND BAHIA HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469503.ts
-#EXTINF:-1 tvg-id="br#band-brasilia" tvg-name="BAND BRASILIA HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND BRASILIA HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441515.ts
-#EXTINF:-1 tvg-id="br#band" tvg-name="BAND CAMPINAS FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND CAMPINAS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441516.ts
-#EXTINF:-1 tvg-id="br#band-minas" tvg-name="BAND MINAS FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND MINAS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441517.ts
-#EXTINF:-1 tvg-id="br#band-minas" tvg-name="BAND MINAS HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND MINAS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441518.ts
-#EXTINF:-1 tvg-id="" tvg-name="BAND PARA FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND PARA FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4475408.ts
-#EXTINF:-1 tvg-id="" tvg-name="BAND PARA HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND PARA HD
-http://anconectlink2.fun:80/89110070989/77208370373/4475409.ts
-#EXTINF:-1 tvg-id="br#band-piaui-hd" tvg-name="BAND PR FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND PR FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441512.ts
-#EXTINF:-1 tvg-id="br#band-rj-hd" tvg-name="BAND RJ FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND RJ FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441509.ts
-#EXTINF:-1 tvg-id="br#band-rj-hd" tvg-name="BAND RJ HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND RJ HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441510.ts
-#EXTINF:-1 tvg-id="br#band-rj-hd" tvg-name="BAND RJ SD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND RJ SD
-http://anconectlink2.fun:80/89110070989/77208370373/4441511.ts
-#EXTINF:-1 tvg-id="br#band-rj-hd" tvg-name="BAND RN HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND RN HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441522.ts
-#EXTINF:-1 tvg-id="br#band-rj-hd" tvg-name="BAND RS HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND RS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441513.ts
-#EXTINF:-1 tvg-id="TVSergipe.br" tvg-name="BAND SERGIPE HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND SERGIPE HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441523.ts
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SP FHD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND SP FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4441506.ts
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SP HD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND SP HD
-http://anconectlink2.fun:80/89110070989/77208370373/4441507.ts
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SP SD" tvg-logo="https://i.ibb.co/tMm3PwmR/Logo-met-lico-da-Band-em-alto-contraste.png" group-title="BAND",BAND SP SD
-http://anconectlink2.fun:80/89110070989/77208370373/4441508.ts
-#EXTINF:-1 tvg-id="br#bandnews-hd" tvg-name="BAND NEWS FHD" tvg-logo="https://i.ibb.co/xLVV51x/bandnews.png" group-title="NOTÍCIAS",BAND NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439922.ts
-#EXTINF:-1 tvg-id="br#bandnews-hd" tvg-name="BAND NEWS HD" tvg-logo="https://i.ibb.co/xLVV51x/bandnews.png" group-title="NOTÍCIAS",BAND NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439923.ts
-#EXTINF:-1 tvg-id="br#bandnews-hd" tvg-name="BAND NEWS SD" tvg-logo="https://i.ibb.co/xLVV51x/bandnews.png" group-title="NOTÍCIAS",BAND NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439924.ts
-#EXTINF:-1 tvg-id="br#bbc-news-hd" tvg-name="BBC NEWS FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4U-1yKFMKbr6WUZmYZPXSb9NObfiw3WMgHjblm7cld8_.png" group-title="NOTÍCIAS",BBC NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439925.ts
-#EXTINF:-1 tvg-id="br#bbc-news-hd" tvg-name="BBC NEWS HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4U-1yKFMKbr6WUZmYZPXSb9NObfiw3WMgHjblm7cld8_.png" group-title="NOTÍCIAS",BBC NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439926.ts
-#EXTINF:-1 tvg-id="br#bbc-news-hd" tvg-name="BBC NEWS SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4U-1yKFMKbr6WUZmYZPXSb9NObfiw3WMgHjblm7cld8_.png" group-title="NOTÍCIAS",BBC NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439927.ts
-#EXTINF:-1 tvg-id="br#bloomberg" tvg-name="BLOOMBERG FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ZEB7zRXvGHx6AndtOrihvha8HscBbxTmOy8jsWwFtCU.png" group-title="NOTÍCIAS",BLOOMBERG FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439928.ts
-#EXTINF:-1 tvg-id="br#bloomberg" tvg-name="BLOOMBERG HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ZEB7zRXvGHx6AndtOrihvha8HscBbxTmOy8jsWwFtCU.png" group-title="NOTÍCIAS",BLOOMBERG HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439929.ts
-#EXTINF:-1 tvg-id="br#bloomberg" tvg-name="BLOOMBERG SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ZEB7zRXvGHx6AndtOrihvha8HscBbxTmOy8jsWwFtCU.png" group-title="NOTÍCIAS",BLOOMBERG SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439930.ts
-#EXTINF:-1 tvg-id="CANALQ.pt" tvg-name="CANAL UOL FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4caBunyM__OAnZkaO6GIkMY8t3GtACAWvECKFOW1Gtp4.png" group-title="NOTÍCIAS",CANAL UOL FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439934.ts
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN BRASIL FHD" tvg-logo="https://i.ibb.co/1qH5BR2/CNN.png" group-title="NOTÍCIAS",CNN BRASIL FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439937.ts
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN BRASIL HD" tvg-logo="https://i.ibb.co/1qH5BR2/CNN.png" group-title="NOTÍCIAS",CNN BRASIL HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439938.ts
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN BRASIL SD" tvg-logo="https://i.ibb.co/1qH5BR2/CNN.png" group-title="NOTÍCIAS",CNN BRASIL SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439939.ts
-#EXTINF:-1 tvg-id="SICInternacional.pt" tvg-name="CNN INTERNACIONAL FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4UMYmXOlCKDJn9ezfHMRQRoZx0k5uDfssyj2Fvm0pWCJ.png" group-title="NOTÍCIAS",CNN INTERNACIONAL FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439940.ts
-#EXTINF:-1 tvg-id="SICInternacional.pt" tvg-name="CNN INTERNACIONAL HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4UMYmXOlCKDJn9ezfHMRQRoZx0k5uDfssyj2Fvm0pWCJ.png" group-title="NOTÍCIAS",CNN INTERNACIONAL HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439941.ts
-#EXTINF:-1 tvg-id="SICInternacional.pt" tvg-name="CNN INTERNACIONAL SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4UMYmXOlCKDJn9ezfHMRQRoZx0k5uDfssyj2Fvm0pWCJ.png" group-title="NOTÍCIAS",CNN INTERNACIONAL SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439942.ts
-#EXTINF:-1 tvg-id="CNNMoney.br" tvg-name="CNN MONEY FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4R_Ous7Pw9hOV2UflQI3UeK5NrSnqK0gUa5YjeTRlWA2.png" group-title="NOTÍCIAS",CNN MONEY FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439943.ts
-#EXTINF:-1 tvg-id="CNNMoney.br" tvg-name="CNN MONEY HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4R_Ous7Pw9hOV2UflQI3UeK5NrSnqK0gUa5YjeTRlWA2.png" group-title="NOTÍCIAS",CNN MONEY HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439944.ts
-#EXTINF:-1 tvg-id="CNNMoney.br" tvg-name="CNN MONEY SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4R_Ous7Pw9hOV2UflQI3UeK5NrSnqK0gUa5YjeTRlWA2.png" group-title="NOTÍCIAS",CNN MONEY SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439945.ts
-#EXTINF:-1 tvg-id="DNews" tvg-name="D NEWS FHD" tvg-logo="https://i.ibb.co/RTKtWjzv/DNews.png" group-title="NOTÍCIAS",D NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439946.ts
-#EXTINF:-1 tvg-id="DNews" tvg-name="D NEWS HD" tvg-logo="https://i.ibb.co/RTKtWjzv/DNews.png" group-title="NOTÍCIAS",D NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439947.ts
-#EXTINF:-1 tvg-id="DNews" tvg-name="D NEWS SD" tvg-logo="https://i.ibb.co/RTKtWjzv/DNews.png" group-title="NOTÍCIAS",D NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439948.ts
-#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GLOBO NEWS FHD" tvg-logo="https://i.ibb.co/gLgvnCZP/cone-met-lico-Globo-FHD-com-brilho-vermelho.png" group-title="NOTÍCIAS",GLOBO NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439949.ts
-#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GLOBO NEWS HD" tvg-logo="https://i.ibb.co/RS55DJL/globonews.png" group-title="NOTÍCIAS",GLOBO NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439950.ts
-#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GLOBO NEWS SD" tvg-logo="https://i.ibb.co/RS55DJL/globonews.png" group-title="NOTÍCIAS",GLOBO NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439951.ts
-#EXTINF:-1 tvg-id="Jovem Pan News" tvg-name="JOVEM PAN NEWS FHD" tvg-logo="https://i.ibb.co/RjXzXy7/jpnews.png" group-title="NOTÍCIAS",JOVEM PAN NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439952.ts
-#EXTINF:-1 tvg-id="Jovem Pan News" tvg-name="JOVEM PAN NEWS HD" tvg-logo="https://i.ibb.co/RjXzXy7/jpnews.png" group-title="NOTÍCIAS",JOVEM PAN NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439953.ts
-#EXTINF:-1 tvg-id="Jovem Pan News" tvg-name="JOVEM PAN NEWS SD" tvg-logo="https://i.ibb.co/RjXzXy7/jpnews.png" group-title="NOTÍCIAS",JOVEM PAN NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439954.ts
-#EXTINF:-1 tvg-id="RecordNews.pt" tvg-name="RECORD NEWS FHD" tvg-logo="https://i.ibb.co/hdwWLFD/recnews.png" group-title="NOTÍCIAS",RECORD NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439958.ts
-#EXTINF:-1 tvg-id="RecordNews.pt" tvg-name="RECORD NEWS HD" tvg-logo="https://i.ibb.co/hdwWLFD/recnews.png" group-title="NOTÍCIAS",RECORD NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439959.ts
-#EXTINF:-1 tvg-id="RecordNews.pt" tvg-name="RECORD NEWS SD" tvg-logo="https://i.ibb.co/hdwWLFD/recnews.png" group-title="NOTÍCIAS",RECORD NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439960.ts
-#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT NEWS FHD" tvg-logo="https://i.ibb.co/27KmNpct/sbtnews.png" group-title="NOTÍCIAS",SBT NEWS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439961.ts
-#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT NEWS HD" tvg-logo="https://i.ibb.co/27KmNpct/sbtnews.png" group-title="NOTÍCIAS",SBT NEWS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439962.ts
-#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT NEWS SD" tvg-logo="https://i.ibb.co/27KmNpct/sbtnews.png" group-title="NOTÍCIAS",SBT NEWS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439963.ts
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="TIMES BRASIL CNBC HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4fU2VlfJMKEj45gKN54CEMOFT5PDML2bDMgMZbq2FeSh.png" group-title="NOTÍCIAS",TIMES BRASIL CNBC HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439965.ts
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="TIMES BRASIL CNBC SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4fU2VlfJMKEj45gKN54CEMOFT5PDML2bDMgMZbq2FeSh.png" group-title="NOTÍCIAS",TIMES BRASIL CNBC SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439966.ts
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV BRASIL SD" tvg-logo="http://anconectlink2.fun:80/images/96q8gLr0OvfcNVSk5oyKqQDkUDx6N1KyDfhHPG0KP18yX7DIJKcbw1wHKL_OYUlX.png" group-title="NOTÍCIAS",TV BRASIL SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439969.ts
-#EXTINF:-1 tvg-id="BoaVontadeTV.br" tvg-name="Boa Vontade TV" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5LaHH19dKOVVftojzEEOteEGlo5rI_wHLZ9ksAt1aJW-A.png" group-title="RELIGIOSOS",Boa Vontade TV
-http://anconectlink2.fun:80/89110070989/77208370373/4465058.ts
-#EXTINF:-1 tvg-id="br#canc-o-nova-hd" tvg-name="Canção Nova" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5JjWvIiIoOM6HNzQ5Q0naZc75H6U59WhbgYgwvBRY-uhA.png" group-title="RELIGIOSOS",Canção Nova
-http://anconectlink2.fun:80/89110070989/77208370373/4465059.ts
-#EXTINF:-1 tvg-id="br#universal-hd" tvg-name="Igreja Universal SD" tvg-logo="" group-title="RELIGIOSOS",Igreja Universal SD
-http://anconectlink2.fun:80/89110070989/77208370373/4465071.ts
-#EXTINF:-1 tvg-id="" tvg-name="IMPD TV" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5LJZ9BtZTke2dwbDV6ZhKCl.png" group-title="RELIGIOSOS",IMPD TV
-http://anconectlink2.fun:80/89110070989/77208370373/4465069.ts
-#EXTINF:-1 tvg-id="TVNovoTempoBrasil.br" tvg-name="Novo Tempo" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5JZ6clTPKbXWZcXbDvdcthSGhufYMyn3087-A9VAhHSpQ.png" group-title="RELIGIOSOS",Novo Tempo
-http://anconectlink2.fun:80/89110070989/77208370373/4465060.ts
-#EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-name="Rede CNT" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5LpoazoxhVes_6wLCoZ4C3Y.png" group-title="RELIGIOSOS",Rede CNT
-http://anconectlink2.fun:80/89110070989/77208370373/4465061.ts
-#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Familia" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5LzPlmnx146YlMXs8v5u2M2PfEALAYwsQHdUsJ9nR2x-Q.png" group-title="RELIGIOSOS",Rede Familia
-http://anconectlink2.fun:80/89110070989/77208370373/4465062.ts
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5Klouw8bdhJiQSi0zVgiXxdkvy96zS8_YOowNA9rieDbQ.png" group-title="RELIGIOSOS",Rede Gospel
-http://anconectlink2.fun:80/89110070989/77208370373/4465063.ts
-#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Mais Familia FHD" tvg-logo="http://anconectlink2.fun:80/images/tDG0W04GzOokqOsYhoP_pBVOMd9onAh9DbEAh-4_Rg-hwjhTwaulAaPjwZthfUN7PK8GSaEhIuObfmkiiAzrHg.png" group-title="RELIGIOSOS",Rede Mais Familia FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4465070.ts
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5LoJFiHkWun3Vcj7qQL-q0XF0g_usOTpkLuDcphF_YVsg.png" group-title="RELIGIOSOS",Rede Vida
-http://anconectlink2.fun:80/89110070989/77208370373/4465064.ts
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5ItwDkYJ-PecQ3dr_SYlQih0LfPpar95Y7IH2XyjOINIQ.png" group-title="RELIGIOSOS",TV Aparecida
-http://anconectlink2.fun:80/89110070989/77208370373/4465065.ts
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" tvg-logo="http://anconectlink2.fun:80/images/tDG0W04GzOokqOsYhoP_pBVOMd9onAh9DbEAh-4_Rg905uXDqWeom-0Poyxdi8rhrg1lY3Ait1_PlyMW7Xr32Q.png" group-title="RELIGIOSOS",TV Evangelizar
-http://anconectlink2.fun:80/89110070989/77208370373/4465066.ts
-#EXTINF:-1 tvg-id="br#tv-mundial" tvg-name="TV Mundial" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5K7svZf7fUpdF9ZQp1abgQLNqzPJ4f7uxhfWKCKiOb-dw.png" group-title="RELIGIOSOS",TV Mundial
-http://anconectlink2.fun:80/89110070989/77208370373/4465067.ts
-#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" tvg-logo="http://anconectlink2.fun:80/images/i7Cq2gqPXWwt3S2EVcU1uQMfmwlvMxsOx1HC-de7g5KYijHej_eSmGGH75tpgGTFf7Qg2FrunoYwreOi7bBlxw.png" group-title="RELIGIOSOS",TV Pai Eterno
-http://anconectlink2.fun:80/89110070989/77208370373/4465068.ts
-#EXTINF:-1 tvg-id="" tvg-name="BR: Globo RBS TV Cruz Alta HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",BR: Globo RBS TV Cruz Alta HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469326.ts
-#EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="Globo Bahia Santa Cruz HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo Bahia Santa Cruz HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469291.ts
-#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo Chapecó FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo Chapecó FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469285.ts
-#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo Chapecó HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo Chapecó HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469286.ts
-#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo Chapecó SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo Chapecó SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469287.ts
-#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo NSC Chapecó FHD²" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC Chapecó FHD²
-http://anconectlink2.fun:80/89110070989/77208370373/4469288.ts
-#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="Globo NSC Florianopolis FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC Florianopolis FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469292.ts
-#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="Globo NSC Florianopolis HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC Florianopolis HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469293.ts
-#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="Globo NSC Florianopolis SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC Florianopolis SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469294.ts
-#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="Globo NSC TV Blumenau FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC TV Blumenau FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469295.ts
-#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="Globo NSC TV Blumenau HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC TV Blumenau HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469296.ts
-#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo NSC TV Chapeco FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC TV Chapeco FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469297.ts
-#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="Globo NSC TV Criciuma FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC TV Criciuma FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469298.ts
-#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="Globo NSC TV Joinville FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo NSC TV Joinville FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469299.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS Passo Fundo HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS Passo Fundo HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469300.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS Pelotas FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS Pelotas FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469289.ts
-#EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="Globo RBS Santa Cruz FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS Santa Cruz FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469301.ts
-#EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="Globo RBS Santa Cruz HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS Santa Cruz HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469302.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Caxias do Sul FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Caxias do Sul FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4485067.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Caxias do Sul HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Caxias do Sul HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469303.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Erechim HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Erechim HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469325.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Pelotas HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Pelotas HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469319.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Pelotas SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Pelotas SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469320.ts
-#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RBS TV Porto Alegre FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Porto Alegre FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469304.ts
-#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RBS TV Porto Alegre HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Porto Alegre HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469305.ts
-#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RBS TV Porto Alegre SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Porto Alegre SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469306.ts
-#EXTINF:-1 tvg-id="RBSTVSantaMaria.br" tvg-name="Globo RBS TV Santa Rosa HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Santa Rosa HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469324.ts
-#EXTINF:-1 tvg-id="br#rbs-tv-florianopolis" tvg-name="Globo RBS TV Uruguaiana HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RBS TV Uruguaiana HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469323.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RPC Cascavel HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Cascavel HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469307.ts
-#EXTINF:-1 tvg-id="RPCTVCuritiba.br" tvg-name="Globo RPC Curitiba FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Curitiba FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469308.ts
-#EXTINF:-1 tvg-id="RPCTVCuritiba.br" tvg-name="Globo RPC Curitiba HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Curitiba HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469309.ts
-#EXTINF:-1 tvg-id="RPCTVCuritiba.br" tvg-name="Globo RPC Curitiba SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Curitiba SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469310.ts
-#EXTINF:-1 tvg-id="RPCTVFozdoIguacu.br" tvg-name="Globo RPC Foz do Iguaçu FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Foz do Iguaçu FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469311.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo RPC Guarapuava HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Guarapuava HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469321.ts
-#EXTINF:-1 tvg-id="br#rpc-curitiba" tvg-name="Globo RPC Londrina HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Londrina HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469312.ts
-#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="Globo RPC Maringa FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Maringa FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469313.ts
-#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="Globo RPC Maringa HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Maringa HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469314.ts
-#EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-name="Globo RPC Paranavaí HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Paranavaí HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469315.ts
-#EXTINF:-1 tvg-id="RPCTVPontaGrossa.br" tvg-name="Globo RPC Ponta Grossa FHD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Ponta Grossa FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4469316.ts
-#EXTINF:-1 tvg-id="RPCTVPontaGrossa.br" tvg-name="Globo RPC Ponta Grossa HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Ponta Grossa HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469317.ts
-#EXTINF:-1 tvg-id="RPCTVPontaGrossa.br" tvg-name="Globo RPC Ponta Grossa SD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo RPC Ponta Grossa SD
-http://anconectlink2.fun:80/89110070989/77208370373/4469318.ts
-#EXTINF:-1 tvg-id="RBSTVSantaMaria.br" tvg-name="Globo Santa Maria HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo Santa Maria HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469290.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo TV Morena Corumbá HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo TV Morena Corumbá HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469322.ts
-#EXTINF:-1 tvg-id="" tvg-name="Globo TV RBS Bagé HD" tvg-logo="https://i.ibb.co/GfPk3vqy/Emblema-Cromado-do-Globo.png" group-title="GLOBO SUL",Globo TV RBS Bagé HD
-http://anconectlink2.fun:80/89110070989/77208370373/4469327.ts
-#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="Cartoon Network • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ewCdnI5oCl-fFtKT_Zh6DHuGr2UfJ4BAy7xNy7HX9hy.png" group-title="INFANTIL",Cartoon Network • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373985.ts
-#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="Cartoon Network • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ewCdnI5oCl-fFtKT_Zh6DHuGr2UfJ4BAy7xNy7HX9hy.png" group-title="INFANTIL",Cartoon Network • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373986.ts
-#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="CARTOON NETWORK SD" tvg-logo="https://i.ibb.co/XWMmzdr/cartoonnetwork.png" group-title="INFANTIL",CARTOON NETWORK SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435867.ts
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="Cartoonito • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4f118OXhkjU_e7In9ffQVmi_-0b8JAp-Cu2sl_RfODP2.png" group-title="INFANTIL",Cartoonito • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373983.ts
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="Cartoonito • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4f118OXhkjU_e7In9ffQVmi_-0b8JAp-Cu2sl_RfODP2.png" group-title="INFANTIL",Cartoonito • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373984.ts
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="CARTOONITO FHD [ALT]" tvg-logo="https://i.ibb.co/sPKYgMR/cartoonito.png" group-title="INFANTIL",CARTOONITO FHD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435745.ts
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="CARTOONITO HD [ALT]" tvg-logo="https://i.ibb.co/sPKYgMR/cartoonito.png" group-title="INFANTIL",CARTOONITO HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435746.ts
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="CARTOONITO SD" tvg-logo="https://i.ibb.co/sPKYgMR/cartoonito.png" group-title="INFANTIL",CARTOONITO SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435868.ts
-#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="Discovery Kids • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4Q9TJHGgQ1wM4i7EWLCBD-j_8XiITHMQvuCaEZfVYmKJ.png" group-title="INFANTIL",Discovery Kids • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373987.ts
-#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="Discovery Kids • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4Q9TJHGgQ1wM4i7EWLCBD-j_8XiITHMQvuCaEZfVYmKJ.png" group-title="INFANTIL",Discovery Kids • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373988.ts
-#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="DISCOVERY KIDS FHD [ALT]" tvg-logo="https://i.ibb.co/y0W06Tf/discoverykids.png" group-title="INFANTIL",DISCOVERY KIDS FHD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435755.ts
-#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="DISCOVERY KIDS HD [ALT]" tvg-logo="https://i.ibb.co/y0W06Tf/discoverykids.png" group-title="INFANTIL",DISCOVERY KIDS HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435756.ts
-#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="DISCOVERY KIDS SD" tvg-logo="https://i.ibb.co/y0W06Tf/discoverykids.png" group-title="INFANTIL",DISCOVERY KIDS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435876.ts
-#EXTINF:-1 tvg-id="Dreamworks.br" tvg-name="DREAMWORKS FHD" tvg-logo="https://scontent.fsjp5-1.fna.fbcdn.net/v/t39.30808-6/895580508_122107087569525721_1697617608487230608_n.jpg?stp=dst-jpg_tt6&cstp=mx355x262&ctp=s355x262&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=k6vK-QVqr84Q7kNvwFG_DNK&_nc_oc=AdptHAG7OyTWs7R54mnbx03lR1ff_v4FGKTbny4wj5eSyp1R8Q3ntuUPMr0fJZzr5HDZae-AJdVcfg_P1uJqoTZp&_nc_zt=23&_nc_ht=scontent.fsjp5-1.fna&_nc_gid=mtQAZGWhZ8J5Tgqmx4l25Q&_nc_ss=7b2a8&oh=00_AQR0IQF8Mw5Pafqv8uoNht0WVUi5a7n1ENaiGNnpH7f0Eg&oe=6AF41C04" group-title="INFANTIL",DREAMWORKS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4471327.ts
-#EXTINF:-1 tvg-id="" tvg-name="DUM DUM FHD" tvg-logo="https://scontent.fsjp5-1.fna.fbcdn.net/v/t39.30808-6/893515025_122107087077525721_6151700620164766948_n.jpg?stp=dst-jpg_tt6&cstp=mx377x292&ctp=s377x292&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=6SpaxiKtDLIQ7kNvwHy_M2S&_nc_oc=AdqkFX6zBnZ2yNEsYzoT86_9zAp8j_Bdacyub7BtT00ktslKON-XGUnFlA-kz50CAS5ESIA1XP9DnR1nbJR8JuBc&_nc_zt=23&_nc_ht=scontent.fsjp5-1.fna&_nc_gid=IhJwqDENr2DxVrwhtGLSgw&_nc_ss=7b2a8&oh=00_AQRGjpWO4k1NEfGSuAhYUfsmImhg77Zcr-4ebAfazcUOpw&oe=6AF41049" group-title="INFANTIL",DUM DUM FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4471326.ts
-#EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4fXFPWLQ4vmPH1TFDsbXHey2EEjtnlrOwoMmGkXywqvb.png" group-title="INFANTIL",Gloob • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373989.ts
-#EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4fXFPWLQ4vmPH1TFDsbXHey2EEjtnlrOwoMmGkXywqvb.png" group-title="INFANTIL",Gloob • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373990.ts
-#EXTINF:-1 tvg-id="Gloob.br" tvg-name="GLOOB SD" tvg-logo="https://i.ibb.co/1JpQ7FR/gloob.png" group-title="INFANTIL",GLOOB SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435919.ts
-#EXTINF:-1 tvg-id="Gloobinho.br" tvg-name="Gloobinho • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4c7w8aNW7M-_yB9QVoCN5Vg76F3P5VTjgDXQ_GKM1BTF.png" group-title="INFANTIL",Gloobinho • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373991.ts
-#EXTINF:-1 tvg-id="Gloobinho.br" tvg-name="Gloobinho • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4c7w8aNW7M-_yB9QVoCN5Vg76F3P5VTjgDXQ_GKM1BTF.png" group-title="INFANTIL",Gloobinho • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373992.ts
-#EXTINF:-1 tvg-id="NickJr.br" tvg-name="Nick JR • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4UhrxIBbzNqJHbzWuuVe-UQhSE11_wyGpt9vpH21R-U3.png" group-title="INFANTIL",Nick JR • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373997.ts
-#EXTINF:-1 tvg-id="NickJr.br" tvg-name="Nick JR • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4UhrxIBbzNqJHbzWuuVe-UQhSE11_wyGpt9vpH21R-U3.png" group-title="INFANTIL",Nick JR • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373998.ts
-#EXTINF:-1 tvg-id="NickJr.br" tvg-name="NICK JR SD" tvg-logo="https://i.ibb.co/RcDrzdW/nickjr.png" group-title="INFANTIL",NICK JR SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435939.ts
-#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="Nickelodeon • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ZW77LfsJ2fQ2WeNlzQdU_trHuXU-eM3E8Wge7EqkX6-.png" group-title="INFANTIL",Nickelodeon • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373995.ts
-#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="Nickelodeon • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4ZW77LfsJ2fQ2WeNlzQdU_trHuXU-eM3E8Wge7EqkX6-.png" group-title="INFANTIL",Nickelodeon • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4373996.ts
-#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="NICKELODEON SD" tvg-logo="https://i.ibb.co/h1DjsJw/nickelodeonhd.png" group-title="INFANTIL",NICKELODEON SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435940.ts
-#EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4f5-NiakEwWr6Ct4AMUEUdkLwkmwoIZPfFsw1w3ZVkco.png" group-title="INFANTIL",Tooncast • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4373999.ts
-#EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4f5-NiakEwWr6Ct4AMUEUdkLwkmwoIZPfFsw1w3ZVkco.png" group-title="INFANTIL",Tooncast • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374000.ts
-#EXTINF:-1 tvg-id="Tooncast.us" tvg-name="TOONCAST SD" tvg-logo="https://i.ibb.co/jvwwcjq/tooncast.png" group-title="INFANTIL",TOONCAST SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435974.ts
-#EXTINF:-1 tvg-id="Gloobinho.br" tvg-name="TV GLOOBINHO SD" tvg-logo="https://i.ibb.co/G9czbMr/globinho.png" group-title="INFANTIL",TV GLOOBINHO SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435977.ts
-#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ratim Bum • FHD" tvg-logo="https://scontent.fsjp5-1.fna.fbcdn.net/v/t39.30808-6/891573820_122107101537525721_9176765758613235661_n.jpg?stp=dst-jpg_tt6&cstp=mx161x157&ctp=s161x157&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nRfdROFHPcMQ7kNvwGFfmiy&_nc_oc=AdrBhgCd_AVYhAZVj5G_RY8xboEIeP0CNVNIdh06o5q1dUTE89iH79pXvXOEBBIj9S-QLLXYjA6ShGfUThEfuZYv&_nc_zt=23&_nc_ht=scontent.fsjp5-1.fna&_nc_gid=mxww2LyEjtn2JMkNX2Ci6A&_nc_ss=7b2a8&oh=00_AQSKlIyLKdvfvclZfRBjceTe37eqaVasJu-uSt7JwRZbrw&oe=6AF44CE4" group-title="INFANTIL",TV Ratim Bum • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374001.ts
-#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ratim Bum • HD" tvg-logo="https://scontent.fsjp5-1.fna.fbcdn.net/v/t39.30808-6/891573820_122107101537525721_9176765758613235661_n.jpg?stp=dst-jpg_tt6&cstp=mx161x157&ctp=s161x157&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nRfdROFHPcMQ7kNvwGFfmiy&_nc_oc=AdrBhgCd_AVYhAZVj5G_RY8xboEIeP0CNVNIdh06o5q1dUTE89iH79pXvXOEBBIj9S-QLLXYjA6ShGfUThEfuZYv&_nc_zt=23&_nc_ht=scontent.fsjp5-1.fna&_nc_gid=mxww2LyEjtn2JMkNX2Ci6A&_nc_ss=7b2a8&oh=00_AQSKlIyLKdvfvclZfRBjceTe37eqaVasJu-uSt7JwRZbrw&oe=6AF44CE4" group-title="INFANTIL",TV Ratim Bum • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374002.ts
-#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="Zoomoo • FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4VWZZO_Ot8NG9Jt19SNaIfxV04eRhSQJRcVHwbH9K7pv.png" group-title="INFANTIL",Zoomoo • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374003.ts
-#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="Zoomoo • HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4VWZZO_Ot8NG9Jt19SNaIfxV04eRhSQJRcVHwbH9K7pv.png" group-title="INFANTIL",Zoomoo • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374004.ts
-#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZOOMOO HD [ALT]" tvg-logo="https://i.ibb.co/f4r9F2g/zoomoo.png" group-title="INFANTIL",ZOOMOO HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435852.ts
-#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO  FHD [ALT]" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4bBdVynMWR0bLfYyX3SaMrlOnBpFLWJqpolMctYVkPa8.png" group-title="HBO",HBO  FHD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435785.ts
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 FHD" tvg-logo="https://i.ibb.co/3SwQTm8/hbo2.png" group-title="HBO",HBO 2 FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439816.ts
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 FHD [ALT]" tvg-logo="https://i.ibb.co/3SwQTm8/hbo2.png" group-title="HBO",HBO 2 FHD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435787.ts
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 HD" tvg-logo="https://i.ibb.co/3SwQTm8/hbo2.png" group-title="HBO",HBO 2 HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439817.ts
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 HD [ALT]" tvg-logo="https://i.ibb.co/3SwQTm8/hbo2.png" group-title="HBO",HBO 2 HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435788.ts
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 SD" tvg-logo="https://i.ibb.co/3SwQTm8/hbo2.png" group-title="HBO",HBO 2 SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439818.ts
-#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO FAMILY FHD" tvg-logo="https://i.ibb.co/w4CgSHc/hbofamily.png" group-title="HBO",HBO FAMILY FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439819.ts
-#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO FAMILY FHD [ALT]" tvg-logo="https://i.ibb.co/w4CgSHc/hbofamily.png" group-title="HBO",HBO FAMILY FHD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435789.ts
-#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO FAMILY HD" tvg-logo="https://i.ibb.co/w4CgSHc/hbofamily.png" group-title="HBO",HBO FAMILY HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439820.ts
-#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO FAMILY HD [ALT]" tvg-logo="https://i.ibb.co/w4CgSHc/hbofamily.png" group-title="HBO",HBO FAMILY HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435790.ts
-#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO FAMILY SD" tvg-logo="https://i.ibb.co/w4CgSHc/hbofamily.png" group-title="HBO",HBO FAMILY SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439821.ts
-#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO FHD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4dQqrwbHKFHhjILblxafHm-O_kXOfLbNv6ua8wsEsrQa.png" group-title="HBO",HBO FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439822.ts
-#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO HD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4dQqrwbHKFHhjILblxafHm-O_kXOfLbNv6ua8wsEsrQa.png" group-title="HBO",HBO HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439823.ts
-#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO HD [ALT]" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4bBdVynMWR0bLfYyX3SaMrlOnBpFLWJqpolMctYVkPa8.png" group-title="HBO",HBO HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435786.ts
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO MUNDI FHD" tvg-logo="https://i.ibb.co/LYT9RxP/hbomunfi.png" group-title="HBO",HBO MUNDI FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439824.ts
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO MUNDI HD" tvg-logo="https://i.ibb.co/LYT9RxP/hbomunfi.png" group-title="HBO",HBO MUNDI HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439825.ts
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO MUNDI HD [ALT]" tvg-logo="https://i.ibb.co/LYT9RxP/hbomunfi.png" group-title="HBO",HBO MUNDI HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435791.ts
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO MUNDI SD" tvg-logo="https://i.ibb.co/LYT9RxP/hbomunfi.png" group-title="HBO",HBO MUNDI SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439826.ts
-#EXTINF:-1 tvg-id="Hboplus.br" tvg-name="HBO PLUS FHD" tvg-logo="https://i.ibb.co/gttxVJr/hbo.png" group-title="HBO",HBO PLUS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439827.ts
-#EXTINF:-1 tvg-id="Hboplus.br" tvg-name="HBO PLUS HD" tvg-logo="https://i.ibb.co/gttxVJr/hbo.png" group-title="HBO",HBO PLUS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439828.ts
-#EXTINF:-1 tvg-id="Hboplus.br" tvg-name="HBO PLUS HD [ALT]" tvg-logo="https://i.ibb.co/gttxVJr/hbo.png" group-title="HBO",HBO PLUS HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435792.ts
-#EXTINF:-1 tvg-id="Hboplus.br" tvg-name="HBO PLUS SD" tvg-logo="https://i.ibb.co/gttxVJr/hbo.png" group-title="HBO",HBO PLUS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439829.ts
-#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO POP FHD" tvg-logo="https://i.ibb.co/vxgTCFZ/hbopop.png" group-title="HBO",HBO POP FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439830.ts
-#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO POP HD" tvg-logo="https://i.ibb.co/vxgTCFZ/hbopop.png" group-title="HBO",HBO POP HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439831.ts
-#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO POP HD [ALT]" tvg-logo="https://i.ibb.co/vxgTCFZ/hbopop.png" group-title="HBO",HBO POP HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435793.ts
-#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO POP SD" tvg-logo="https://i.ibb.co/vxgTCFZ/hbopop.png" group-title="HBO",HBO POP SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439832.ts
-#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO SD" tvg-logo="http://anconectlink2.fun:80/images/dsAt8cMDBjbP3mVNdeYR4dQqrwbHKFHhjILblxafHm-O_kXOfLbNv6ua8wsEsrQa.png" group-title="HBO",HBO SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439833.ts
-#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO SIGNATURE FHD" tvg-logo="https://i.ibb.co/0j7kL1f/hbosign.png" group-title="HBO",HBO SIGNATURE FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439834.ts
-#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO SIGNATURE HD" tvg-logo="https://i.ibb.co/0j7kL1f/hbosign.png" group-title="HBO",HBO SIGNATURE HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439835.ts
-#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO SIGNATURE HD [ALT]" tvg-logo="https://i.ibb.co/0j7kL1f/hbosign.png" group-title="HBO",HBO SIGNATURE HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435794.ts
-#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO SIGNATURE SD" tvg-logo="https://i.ibb.co/0j7kL1f/hbosign.png" group-title="HBO",HBO SIGNATURE SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439836.ts
-#EXTINF:-1 tvg-id="HBOXtreme.br" tvg-name="HBO XTREME FHD" tvg-logo="https://i.ibb.co/pynX5LS/hboextreme.png" group-title="HBO",HBO XTREME FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4439837.ts
-#EXTINF:-1 tvg-id="HBOXtreme.br" tvg-name="HBO XTREME HD" tvg-logo="https://i.ibb.co/pynX5LS/hboextreme.png" group-title="HBO",HBO XTREME HD
-http://anconectlink2.fun:80/89110070989/77208370373/4439838.ts
-#EXTINF:-1 tvg-id="HBOXtreme.br" tvg-name="HBO XTREME HD [ALT]" tvg-logo="https://i.ibb.co/pynX5LS/hboextreme.png" group-title="HBO",HBO XTREME HD [ALT]
-http://anconectlink2.fun:80/89110070989/77208370373/4435795.ts
-#EXTINF:-1 tvg-id="HBOXtreme.br" tvg-name="HBO XTREME SD" tvg-logo="https://i.ibb.co/pynX5LS/hboextreme.png" group-title="HBO",HBO XTREME SD
-http://anconectlink2.fun:80/89110070989/77208370373/4439839.ts
-#EXTINF:-1 tvg-id="Record.br" tvg-name="Record SC" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record SC
-http://anconectlink2.fun:80/89110070989/77208370373/4470277.ts
-#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="Record TV Bahia FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Bahia FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470278.ts
-#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="Record TV Bahia HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Bahia HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470279.ts
-#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="Record TV Bahia SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Bahia SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470280.ts
-#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="Record TV Bauru HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Bauru HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470306.ts
-#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="Record TV Belem HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Belem HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470281.ts
-#EXTINF:-1 tvg-id="br#record-brasilia" tvg-name="Record TV Brasília FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Brasília FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470282.ts
-#EXTINF:-1 tvg-id="br#record-brasilia" tvg-name="Record TV Brasília HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Brasília HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470283.ts
-#EXTINF:-1 tvg-id="br#record-brasilia" tvg-name="Record TV Brasília SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Brasília SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470284.ts
-#EXTINF:-1 tvg-id="RecordTVGoias.br" tvg-name="Record TV Goias" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Goias
-http://anconectlink2.fun:80/89110070989/77208370373/4470285.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV Juara HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Juara HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470303.ts
-#EXTINF:-1 tvg-id="br#record-minas" tvg-name="Record TV Juina HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Juina HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470302.ts
-#EXTINF:-1 tvg-id="br#record-minas" tvg-name="Record TV Minas FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Minas FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470289.ts
-#EXTINF:-1 tvg-id="br#record-minas" tvg-name="Record TV Minas HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Minas HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470290.ts
-#EXTINF:-1 tvg-id="br#record-minas" tvg-name="Record TV Minas SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Minas SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470291.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV Parana FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Parana FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470304.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV Parana HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Parana HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470305.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV Rio FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Rio FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470292.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV Rio HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Rio HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470293.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV Rio SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Rio SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470294.ts
-#EXTINF:-1 tvg-id="br#record-tv-rs" tvg-name="Record TV RS FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV RS FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470295.ts
-#EXTINF:-1 tvg-id="br#record-tv-rs" tvg-name="Record TV RS HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV RS HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470296.ts
-#EXTINF:-1 tvg-id="br#record-tv-rs" tvg-name="Record TV RS SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV RS SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470297.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV SJ Rio Preto FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SJ Rio Preto FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470307.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV SJ Rio Preto HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SJ Rio Preto HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470308.ts
-#EXTINF:-1 tvg-id="br#record-rio" tvg-name="Record TV SJ Rio Preto SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SJ Rio Preto SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470309.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV SP FHD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SP FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4470298.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV SP HD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SP HD
-http://anconectlink2.fun:80/89110070989/77208370373/4470299.ts
-#EXTINF:-1 tvg-id="br#record-hd" tvg-name="Record TV SP SD" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV SP SD
-http://anconectlink2.fun:80/89110070989/77208370373/4470300.ts
-#EXTINF:-1 tvg-id="TVTropical.br" tvg-name="Record TV Tropical" tvg-logo="https://i.ibb.co/qMJz5PzH/cone-cromado-da-Record-TV.png" group-title="RECORD",Record TV Tropical
-http://anconectlink2.fun:80/89110070989/77208370373/4470301.ts
-#EXTINF:-1 tvg-id="br#tv-alterosa" tvg-name="SBT ALTEROSA • SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT ALTEROSA • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4375187.ts
-#EXTINF:-1 tvg-id="br#tv-alterosa" tvg-name="SBT Alterosa MG • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Alterosa MG • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374277.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT Aratu • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Aratu • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374279.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT Aratu • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Aratu • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374280.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT ARATU • SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT ARATU • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4375188.ts
-#EXTINF:-1 tvg-id="br#sbt-belem-hd" tvg-name="SBT Belem • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Belem • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374281.ts
-#EXTINF:-1 tvg-id="br#sbt-belem-hd" tvg-name="SBT Belem • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Belem • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374282.ts
-#EXTINF:-1 tvg-id="br#sbt-brasilia" tvg-name="SBT Brasilia • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Brasilia • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374283.ts
-#EXTINF:-1 tvg-id="br#sbt-brasilia" tvg-name="SBT Brasilia • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Brasilia • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374284.ts
-#EXTINF:-1 tvg-id="TVCapixaba.br" tvg-name="SBT Capixaba • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Capixaba • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374285.ts
-#EXTINF:-1 tvg-id="TVCapixaba.br" tvg-name="SBT Capixaba • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Capixaba • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374286.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Central • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Central • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374287.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Central • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Central • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374288.ts
-#EXTINF:-1 tvg-id="BandCuritiba.br" tvg-name="SBT Curitiba • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Curitiba • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374265.ts
-#EXTINF:-1 tvg-id="BandCuritiba.br" tvg-name="SBT Curitiba • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Curitiba • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374266.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Goias • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Goias • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374289.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Goias • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Goias • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374290.ts
-#EXTINF:-1 tvg-id="SBTMS.br" tvg-name="SBT MG • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT MG • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374293.ts
-#EXTINF:-1 tvg-id="SBTMS.br" tvg-name="SBT MG • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT MG • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374294.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PARA • SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PARA • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4375192.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PB • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PB • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374297.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PB • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PB • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374298.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PE • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PE • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374299.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PE • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PE • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374300.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PG • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PG • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374301.ts
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-name="SBT PG • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT PG • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374302.ts
-#EXTINF:-1 tvg-id="br#sbt-piaui" tvg-name="SBT Piaui • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Piaui • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374303.ts
-#EXTINF:-1 tvg-id="br#sbt-piaui" tvg-name="SBT Piaui • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Piaui • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374304.ts
-#EXTINF:-1 tvg-id="RedeMassa.br" tvg-name="SBT REDE MASSA PARANA • SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT REDE MASSA PARANA • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4375194.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RJ • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RJ • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374307.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RJ • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RJ • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374308.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RJ • SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RJ • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4375193.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RP • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RP • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374309.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RP • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RP • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374310.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RS • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RS • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374311.ts
-#EXTINF:-1 tvg-id="br#sbt-rs" tvg-name="SBT RS • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT RS • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374312.ts
-#EXTINF:-1 tvg-id="SBT HD" tvg-name="SBT SC • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT SC • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374313.ts
-#EXTINF:-1 tvg-id="SBT HD" tvg-name="SBT SC • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT SC • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374314.ts
-#EXTINF:-1 tvg-id="SBT HD" tvg-name="SBT SP • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT SP • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374315.ts
-#EXTINF:-1 tvg-id="SBT HD" tvg-name="SBT SP • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT SP • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374316.ts
-#EXTINF:-1 tvg-id="SBT HD" tvg-name="SBT SP SD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT SP SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435956.ts
-#EXTINF:-1 tvg-id="TVAratu.br" tvg-name="SBT TV Aratu • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT TV Aratu • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374319.ts
-#EXTINF:-1 tvg-id="TVAratu.br" tvg-name="SBT TV Aratu • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT TV Aratu • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374320.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT TV REDE MASSA PARANÁ  • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT TV REDE MASSA PARANÁ  • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4375197.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Vtv • FHD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Vtv • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374321.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBT Vtv • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBT Vtv • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374322.ts
-#EXTINF:-1 tvg-id="" tvg-name="SBTosa MG • HD" tvg-logo="https://i.ibb.co/GwRk10q/Logo-SBT-Multicolorido-em-Moldura-Cromada.png" group-title="SBT",SBTosa MG • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374278.ts
-#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="TELECINE ACTION • FHD" tvg-logo="https://i.ibb.co/k2dd4DcZ/Logo-Telecine-Action-em-Chrome.png" group-title="TELECINE",TELECINE ACTION • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374363.ts
-#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="TELECINE ACTION • HD" tvg-logo="https://i.ibb.co/k2dd4DcZ/Logo-Telecine-Action-em-Chrome.png" group-title="TELECINE",TELECINE ACTION • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374364.ts
-#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="TELECINE ACTION • HD¹" tvg-logo="https://i.ibb.co/k2dd4DcZ/Logo-Telecine-Action-em-Chrome.png" group-title="TELECINE",TELECINE ACTION • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435836.ts
-#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="TELECINE ACTION • SD" tvg-logo="https://i.ibb.co/k2dd4DcZ/Logo-Telecine-Action-em-Chrome.png" group-title="TELECINE",TELECINE ACTION • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435965.ts
-#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="TELECINE CULT • FHD" tvg-logo="https://i.ibb.co/zFGcsqP/tccult.png" group-title="TELECINE",TELECINE CULT • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374365.ts
-#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="TELECINE CULT • HD" tvg-logo="https://i.ibb.co/zFGcsqP/tccult.png" group-title="TELECINE",TELECINE CULT • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374366.ts
-#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="TELECINE CULT • HD¹" tvg-logo="https://i.ibb.co/zFGcsqP/tccult.png" group-title="TELECINE",TELECINE CULT • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435837.ts
-#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="TELECINE CULT • SD" tvg-logo="https://i.ibb.co/zFGcsqP/tccult.png" group-title="TELECINE",TELECINE CULT • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435966.ts
-#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="TELECINE FUN • FHD" tvg-logo="https://i.ibb.co/RHFRwzQ/tcfun.png" group-title="TELECINE",TELECINE FUN • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374367.ts
-#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="TELECINE FUN • HD" tvg-logo="https://i.ibb.co/RHFRwzQ/tcfun.png" group-title="TELECINE",TELECINE FUN • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374368.ts
-#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="TELECINE FUN • HD¹" tvg-logo="https://i.ibb.co/RHFRwzQ/tcfun.png" group-title="TELECINE",TELECINE FUN • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435838.ts
-#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="TELECINE FUN • SD" tvg-logo="https://i.ibb.co/RHFRwzQ/tcfun.png" group-title="TELECINE",TELECINE FUN • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435967.ts
-#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="TELECINE PIPOCA • FHD" tvg-logo="https://i.ibb.co/d5TGjz6/tcpipoca.png" group-title="TELECINE",TELECINE PIPOCA • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374369.ts
-#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="TELECINE PIPOCA • HD" tvg-logo="https://i.ibb.co/d5TGjz6/tcpipoca.png" group-title="TELECINE",TELECINE PIPOCA • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374370.ts
-#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="TELECINE PIPOCA • HD¹" tvg-logo="https://i.ibb.co/d5TGjz6/tcpipoca.png" group-title="TELECINE",TELECINE PIPOCA • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435839.ts
-#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="TELECINE PIPOCA • SD" tvg-logo="https://i.ibb.co/d5TGjz6/tcpipoca.png" group-title="TELECINE",TELECINE PIPOCA • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435968.ts
-#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="TELECINE PREMIUM • FHD" tvg-logo="https://i.ibb.co/ZhMZT0D/tcpremium.png" group-title="TELECINE",TELECINE PREMIUM • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374371.ts
-#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="TELECINE PREMIUM • HD" tvg-logo="https://i.ibb.co/ZhMZT0D/tcpremium.png" group-title="TELECINE",TELECINE PREMIUM • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374372.ts
-#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="TELECINE PREMIUM • HD¹" tvg-logo="https://i.ibb.co/ZhMZT0D/tcpremium.png" group-title="TELECINE",TELECINE PREMIUM • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435840.ts
-#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="TELECINE PREMIUM • SD" tvg-logo="https://i.ibb.co/ZhMZT0D/tcpremium.png" group-title="TELECINE",TELECINE PREMIUM • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435969.ts
-#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="TELECINE TOUCH • FHD" tvg-logo="https://i.ibb.co/cb0h61D/tctouch.png" group-title="TELECINE",TELECINE TOUCH • FHD
-http://anconectlink2.fun:80/89110070989/77208370373/4374373.ts
-#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="TELECINE TOUCH • HD" tvg-logo="https://i.ibb.co/cb0h61D/tctouch.png" group-title="TELECINE",TELECINE TOUCH • HD
-http://anconectlink2.fun:80/89110070989/77208370373/4374374.ts
-#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="TELECINE TOUCH • HD¹" tvg-logo="https://i.ibb.co/cb0h61D/tctouch.png" group-title="TELECINE",TELECINE TOUCH • HD¹
-http://anconectlink2.fun:80/89110070989/77208370373/4435841.ts
-#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="TELECINE TOUCH • SD" tvg-logo="https://i.ibb.co/cb0h61D/tctouch.png" group-title="TELECINE",TELECINE TOUCH • SD
-http://anconectlink2.fun:80/89110070989/77208370373/4435970.ts
+#EXTINF:-1 tvg-name="AgroMais 4K" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais 4K
+http://thorrex.com:80/704571/9njPDS/103532.ts
+#EXTINF:-1 tvg-name="AgroMais FHD" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais FHD
+http://thorrex.com:80/704571/9njPDS/71764.ts
+#EXTINF:-1 tvg-name="AgroMais FHD [H265]" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71765.ts
+#EXTINF:-1 tvg-name="AgroMais HD" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais HD
+http://thorrex.com:80/704571/9njPDS/71766.ts
+#EXTINF:-1 tvg-name="AgroMais SD" tvg-logo="http://www.acstatic.co/logos/canais/agromais.png" group-title="Canais | Abertos",AgroMais SD
+http://thorrex.com:80/704571/9njPDS/71767.ts
+#EXTINF:-1 tvg-name="Band SP FHD" tvg-logo="http://thorrex.com/static/logos/canais/band.png" group-title="Canais | Abertos",Band SP FHD
+http://thorrex.com:80/704571/9njPDS/79311.ts
+#EXTINF:-1 tvg-name="Band SP FHD [H265]" tvg-logo="http://thorrex.com/images/abb329697106ebb6f051ab5ab2d39dfd.png" group-title="Canais | Abertos",Band SP FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104943.ts
+#EXTINF:-1 timeshift="7" tvg-name="Band SP HD" tvg-logo="http://thorrex.com/static/logos/canais/band.png" group-title="Canais | Abertos",Band SP HD
+http://thorrex.com:80/704571/9njPDS/72597.ts
+#EXTINF:-1 tvg-name="Band SP SD" tvg-logo="http://thorrex.com/static/logos/canais/band.png" group-title="Canais | Abertos",Band SP SD
+http://thorrex.com:80/704571/9njPDS/79312.ts
+#EXTINF:-1 tvg-name="Canal do Boi 4K" tvg-logo="http://acstatic.co/logos/canais/canaldoboi.png" group-title="Canais | Abertos",Canal do Boi 4K
+http://thorrex.com:80/704571/9njPDS/103516.ts
+#EXTINF:-1 tvg-name="Canal do Boi FHD" tvg-logo="http://acstatic.co/logos/canais/canaldoboi.png" group-title="Canais | Abertos",Canal do Boi FHD
+http://thorrex.com:80/704571/9njPDS/71820.ts
+#EXTINF:-1 tvg-name="Canal do Boi HD" tvg-logo="http://acstatic.co/logos/canais/canaldoboi.png" group-title="Canais | Abertos",Canal do Boi HD
+http://thorrex.com:80/704571/9njPDS/71821.ts
+#EXTINF:-1 tvg-name="Canal do Boi SD" tvg-logo="http://thorrex.com/static/logos/canais/canaldoboi.png" group-title="Canais | Abertos",Canal do Boi SD
+http://thorrex.com:80/704571/9njPDS/71822.ts
+#EXTINF:-1 tvg-name="Canal Rural 4K" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural 4K
+http://thorrex.com:80/704571/9njPDS/178516.ts
+#EXTINF:-1 tvg-name="Canal Rural FHD" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural FHD
+http://thorrex.com:80/704571/9njPDS/178512.ts
+#EXTINF:-1 tvg-name="Canal Rural FHD [H265]" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural FHD [H265]
+http://thorrex.com:80/704571/9njPDS/178515.ts
+#EXTINF:-1 tvg-name="Canal Rural HD" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural HD
+http://thorrex.com:80/704571/9njPDS/178513.ts
+#EXTINF:-1 tvg-name="Canal Rural SD" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural SD
+http://thorrex.com:80/704571/9njPDS/71823.ts
+#EXTINF:-1 tvg-name="Canal Rural SD" tvg-logo="http://thorrex.com/images/fd9212142eedf1910dcba86a14dfdd81.png" group-title="Canais | Abertos",Canal Rural SD
+http://thorrex.com:80/704571/9njPDS/178514.ts
+#EXTINF:-1 tvg-name="Cultura 4K" tvg-logo="http://acstatic.co/logos/canais/tvcultura.png" group-title="Canais | Abertos",Cultura 4K
+http://thorrex.com:80/704571/9njPDS/103513.ts
+#EXTINF:-1 tvg-name="Cultura FHD" tvg-logo="http://acstatic.co/logos/canais/tvcultura.png" group-title="Canais | Abertos",Cultura FHD
+http://thorrex.com:80/704571/9njPDS/71851.ts
+#EXTINF:-1 tvg-name="Cultura FHD [H265]" tvg-logo="http://acstatic.co/logos/canais/tvcultura.png" group-title="Canais | Abertos",Cultura FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71852.ts
+#EXTINF:-1 timeshift="7" tvg-name="Cultura HD" tvg-logo="http://acstatic.co/logos/canais/tvcultura.png" group-title="Canais | Abertos",Cultura HD
+http://thorrex.com:80/704571/9njPDS/71853.ts
+#EXTINF:-1 tvg-name="Cultura SD" tvg-logo="http://thorrex.com/static/logos/canais/curta.png" group-title="Canais | Abertos",Cultura SD
+http://thorrex.com:80/704571/9njPDS/71854.ts
+#EXTINF:-1 tvg-name="Futura 4K" tvg-logo="http://thorrex.com/static/logos/canais/futura.png" group-title="Canais | Abertos",Futura 4K
+http://thorrex.com:80/704571/9njPDS/103499.ts
+#EXTINF:-1 tvg-name="Futura FHD" tvg-logo="http://thorrex.com/static/logos/canais/futura.png" group-title="Canais | Abertos",Futura FHD
+http://thorrex.com:80/704571/9njPDS/71962.ts
+#EXTINF:-1 tvg-name="Futura FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/futura.png" group-title="Canais | Abertos",Futura FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71963.ts
+#EXTINF:-1 timeshift="7" tvg-name="Futura HD" tvg-logo="http://thorrex.com/static/logos/canais/futura.png" group-title="Canais | Abertos",Futura HD
+http://thorrex.com:80/704571/9njPDS/71964.ts
+#EXTINF:-1 tvg-name="Futura SD" tvg-logo="http://thorrex.com/static/logos/canais/futura.png" group-title="Canais | Abertos",Futura SD
+http://thorrex.com:80/704571/9njPDS/71965.ts
+#EXTINF:-1 tvg-name="RedeTV FHD" tvg-logo="http://thorrex.com/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV FHD
+http://thorrex.com:80/704571/9njPDS/72297.ts
+#EXTINF:-1 tvg-name="RedeTV FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/redetv.png" group-title="Canais | Abertos",RedeTV FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72298.ts
+#EXTINF:-1 timeshift="7" tvg-name="RedeTV HD" tvg-logo="http://thorrex.com/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV HD
+http://thorrex.com:80/704571/9njPDS/72299.ts
+#EXTINF:-1 tvg-name="RedeTV SD" tvg-logo="http://thorrex.com/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV SD
+http://thorrex.com:80/704571/9njPDS/72300.ts
+#EXTINF:-1 tvg-name="RedeTV 4K" tvg-logo="http://thorrex.com/images/730b1aa20e87fbb7b2101a02fe806630.png" group-title="Canais | Abertos",RedeTV 4K
+http://thorrex.com:80/704571/9njPDS/178532.ts
+#EXTINF:-1 tvg-name="SBT Rede Massa PR HD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT Rede Massa PR HD
+http://thorrex.com:80/704571/9njPDS/72305.ts
+#EXTINF:-1 tvg-name="SBT RJ FHD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT RJ FHD
+http://thorrex.com:80/704571/9njPDS/108681.ts
+#EXTINF:-1 tvg-name="SBT RJ HD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT RJ HD
+http://thorrex.com:80/704571/9njPDS/108682.ts
+#EXTINF:-1 tvg-name="SBT RJ SD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT RJ SD
+http://thorrex.com:80/704571/9njPDS/108683.ts
+#EXTINF:-1 tvg-name="SBT RS HD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT RS HD
+http://thorrex.com:80/704571/9njPDS/75028.ts
+#EXTINF:-1 tvg-name="SBT SP FHD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT SP FHD
+http://thorrex.com:80/704571/9njPDS/77963.ts
+#EXTINF:-1 tvg-name="SBT SP FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT SP FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104939.ts
+#EXTINF:-1 timeshift="7" tvg-name="SBT SP HD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT SP HD
+http://thorrex.com:80/704571/9njPDS/72598.ts
+#EXTINF:-1 tvg-name="SBT SP SD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT SP SD
+http://thorrex.com:80/704571/9njPDS/77964.ts
+#EXTINF:-1 tvg-name="SBT TV Alterosa HD" tvg-logo="http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png" group-title="Canais | Abertos",SBT TV Alterosa HD
+http://thorrex.com:80/704571/9njPDS/72621.ts
+#EXTINF:-1 tvg-name="TV Brasil 4K" tvg-logo="http://thorrex.com/static/logos/canais/tvbrasil.png" group-title="Canais | Abertos",TV Brasil 4K
+http://thorrex.com:80/704571/9njPDS/103463.ts
+#EXTINF:-1 tvg-name="TV Brasil FHD" tvg-logo="http://thorrex.com/static/logos/canais/tvbrasil.png" group-title="Canais | Abertos",TV Brasil FHD
+http://thorrex.com:80/704571/9njPDS/72399.ts
+#EXTINF:-1 tvg-name="TV Brasil FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/tvbrasil.png" group-title="Canais | Abertos",TV Brasil FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72400.ts
+#EXTINF:-1 timeshift="7" tvg-name="TV Brasil HD" tvg-logo="http://thorrex.com/static/logos/canais/tvbrasil.png" group-title="Canais | Abertos",TV Brasil HD
+http://thorrex.com:80/704571/9njPDS/72401.ts
+#EXTINF:-1 tvg-name="TV Gazeta FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/tvgazeta.png" group-title="Canais | Abertos",TV Gazeta FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104919.ts
+#EXTINF:-1 tvg-name="TV Gazeta SP 4K" tvg-logo="" group-title="Canais | Abertos",TV Gazeta SP 4K
+http://thorrex.com:80/704571/9njPDS/178520.ts
+#EXTINF:-1 tvg-name="TV Gazeta SP FHD" tvg-logo="http://thorrex.com/images/2baf5152b328307749ffbafedb684497.png" group-title="Canais | Abertos",TV Gazeta SP FHD
+http://thorrex.com:80/704571/9njPDS/104917.ts
+#EXTINF:-1 tvg-name="TV Gazeta SP HD" tvg-logo="http://thorrex.com/images/2baf5152b328307749ffbafedb684497.png" group-title="Canais | Abertos",TV Gazeta SP HD
+http://thorrex.com:80/704571/9njPDS/72406.ts
+#EXTINF:-1 tvg-name="TV Gazeta SP [H265]" tvg-logo="" group-title="Canais | Abertos",TV Gazeta SP [H265]
+http://thorrex.com:80/704571/9njPDS/178519.ts
+#EXTINF:-1 tvg-name="TV Uniao 4K" tvg-logo="" group-title="Canais | Abertos",TV Uniao 4K
+http://thorrex.com:80/704571/9njPDS/103457.ts
+#EXTINF:-1 tvg-name="TV Uniao Fortaleza FHD" tvg-logo="" group-title="Canais | Abertos",TV Uniao Fortaleza FHD
+http://thorrex.com:80/704571/9njPDS/100420.ts
+#EXTINF:-1 tvg-name="TV Uniao FHD [H265]" tvg-logo="" group-title="Canais | Abertos",TV Uniao FHD [H265]
+http://thorrex.com:80/704571/9njPDS/100422.ts
+#EXTINF:-1 tvg-name="TV Uniao Fortaleza HD" tvg-logo="" group-title="Canais | Abertos",TV Uniao Fortaleza HD
+http://thorrex.com:80/704571/9njPDS/100423.ts
+#EXTINF:-1 tvg-name="TV Uniao Fortaleza SD" tvg-logo="" group-title="Canais | Abertos",TV Uniao Fortaleza SD
+http://thorrex.com:80/704571/9njPDS/100424.ts
+#EXTINF:-1 tvg-name="SBT TV Alterosa FHD" tvg-logo="http://fanc.tmsimg.com/assets/s104210_ll_h3_aa.png" group-title="Canais | Abertos",SBT TV Alterosa FHD
+http://thorrex.com:80/704571/9njPDS/218366.ts
+#EXTINF:-1 tvg-name="SBT RS FHD" tvg-logo="http://fanc.tmsimg.com/assets/s103756_ll_h3_aa.png" group-title="Canais | Abertos",SBT RS FHD
+http://thorrex.com:80/704571/9njPDS/218367.ts
+#EXTINF:-1 tvg-name="Band Ribeirao Preto HD" tvg-logo="http://thorrex.com/images/abb329697106ebb6f051ab5ab2d39dfd.png" group-title="Canais | Abertos",Band Ribeirao Preto HD
+http://thorrex.com:80/704571/9njPDS/286483.ts
+#EXTINF:-1 tvg-name="SBT Ribeirao Preto HD" tvg-logo="http://thorrex.com/static/logos/canais/sbt.png" group-title="Canais | Abertos",SBT Ribeirao Preto HD
+http://thorrex.com:80/704571/9njPDS/286484.ts
+#EXTINF:-1 tvg-name="SBT VTV Santos Campinas FHD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT VTV Santos Campinas FHD
+http://thorrex.com:80/704571/9njPDS/350093.ts
+#EXTINF:-1 tvg-name="SBT VTV Santos Campinas HD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT VTV Santos Campinas HD
+http://thorrex.com:80/704571/9njPDS/350094.ts
+#EXTINF:-1 tvg-name="SBT VTV Santos Campinas SD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT VTV Santos Campinas SD
+http://thorrex.com:80/704571/9njPDS/350095.ts
+#EXTINF:-1 tvg-name="SBT Thathi Vale FHD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT Thathi Vale FHD
+http://thorrex.com:80/704571/9njPDS/350096.ts
+#EXTINF:-1 tvg-name="SBT Thathi Vale HD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT Thathi Vale HD
+http://thorrex.com:80/704571/9njPDS/350097.ts
+#EXTINF:-1 tvg-name="SBT Thathi Vale SD" tvg-logo="http://thorrex.com/images/cdeca592bbb91b4c697cb75440c2bf83.png" group-title="Canais | Abertos",SBT Thathi Vale SD
+http://thorrex.com:80/704571/9njPDS/350098.ts
+#EXTINF:-1 tvg-name="Band News 4K" tvg-logo="http://thorrex.com/static/logos/canais/bandnews.png" group-title="Canais | Notícias",Band News 4K
+http://thorrex.com:80/704571/9njPDS/103526.ts
+#EXTINF:-1 tvg-name="Band News FHD" tvg-logo="http://thorrex.com/static/logos/canais/bandnews.png" group-title="Canais | Notícias",Band News FHD
+http://thorrex.com:80/704571/9njPDS/71789.ts
+#EXTINF:-1 tvg-name="Band News FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/bandnews.png" group-title="Canais | Notícias",Band News FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71790.ts
+#EXTINF:-1 timeshift="7" tvg-name="Band News HD" tvg-logo="http://thorrex.com/static/logos/canais/bandnews.png" group-title="Canais | Notícias",Band News HD
+http://thorrex.com:80/704571/9njPDS/71791.ts
+#EXTINF:-1 tvg-name="Band News SD" tvg-logo="http://thorrex.com/images/abb329697106ebb6f051ab5ab2d39dfd.png" group-title="Canais | Notícias",Band News SD
+http://thorrex.com:80/704571/9njPDS/71792.ts
+#EXTINF:-1 tvg-name="CNN Brasil 4K" tvg-logo="http://thorrex.com/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil 4K
+http://thorrex.com:80/704571/9njPDS/71798.ts
+#EXTINF:-1 tvg-name="CNN Brasil FHD" tvg-logo="http://thorrex.com/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil FHD
+http://thorrex.com:80/704571/9njPDS/71837.ts
+#EXTINF:-1 tvg-name="CNN Brasil FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71838.ts
+#EXTINF:-1 timeshift="7" tvg-name="CNN Brasil HD" tvg-logo="http://thorrex.com/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil HD
+http://thorrex.com:80/704571/9njPDS/71839.ts
+#EXTINF:-1 tvg-name="CNN Brasil SD" tvg-logo="http://thorrex.com/static/logos/canais/cnn.png" group-title="Canais | Notícias",CNN Brasil SD
+http://thorrex.com:80/704571/9njPDS/71840.ts
+#EXTINF:-1 tvg-name="Eurochannel FHD" tvg-logo="http://thorrex.com/images/e319732e23a51cafb209d07c7a26c615.jpg" group-title="Canais | Notícias",Eurochannel FHD
+http://thorrex.com:80/704571/9njPDS/104910.ts
+#EXTINF:-1 tvg-name="Eurochannel FHD [H265]" tvg-logo="http://thorrex.com/images/e319732e23a51cafb209d07c7a26c615.jpg" group-title="Canais | Notícias",Eurochannel FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104913.ts
+#EXTINF:-1 tvg-name="Eurochannel HD" tvg-logo="http://thorrex.com/images/e319732e23a51cafb209d07c7a26c615.jpg" group-title="Canais | Notícias",Eurochannel HD
+http://thorrex.com:80/704571/9njPDS/104911.ts
+#EXTINF:-1 tvg-name="Eurochannel SD" tvg-logo="http://thorrex.com/images/e319732e23a51cafb209d07c7a26c615.jpg" group-title="Canais | Notícias",Eurochannel SD
+http://thorrex.com:80/704571/9njPDS/104912.ts
+#EXTINF:-1 tvg-name="France 24 4K" tvg-logo="" group-title="Canais | Notícias",France 24 4K
+http://thorrex.com:80/704571/9njPDS/103500.ts
+#EXTINF:-1 tvg-name="France 24 FHD" tvg-logo="" group-title="Canais | Notícias",France 24 FHD
+http://thorrex.com:80/704571/9njPDS/104906.ts
+#EXTINF:-1 tvg-name="France 24 FHD [H265]" tvg-logo="" group-title="Canais | Notícias",France 24 FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104942.ts
+#EXTINF:-1 tvg-name="France 24 HD" tvg-logo="" group-title="Canais | Notícias",France 24 HD
+http://thorrex.com:80/704571/9njPDS/104907.ts
+#EXTINF:-1 tvg-name="France 24 SD" tvg-logo="" group-title="Canais | Notícias",France 24 SD
+http://thorrex.com:80/704571/9njPDS/104941.ts
+#EXTINF:-1 tvg-name="Globo News 4K" tvg-logo="http://thorrex.com/static/logos/canais/globonews.png" group-title="Canais | Notícias",Globo News 4K
+http://thorrex.com:80/704571/9njPDS/90248.ts
+#EXTINF:-1 tvg-name="Globo News FHD" tvg-logo="http://thorrex.com/static/logos/canais/globonews.png" group-title="Canais | Notícias",Globo News FHD
+http://thorrex.com:80/704571/9njPDS/71997.ts
+#EXTINF:-1 tvg-name="Globo News FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/globonews.png" group-title="Canais | Notícias",Globo News FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71998.ts
+#EXTINF:-1 timeshift="7" tvg-name="Globo News HD" tvg-logo="http://thorrex.com/static/logos/canais/globonews.png" group-title="Canais | Notícias",Globo News HD
+http://thorrex.com:80/704571/9njPDS/71999.ts
+#EXTINF:-1 tvg-name="Globo News SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Notícias",Globo News SD
+http://thorrex.com:80/704571/9njPDS/131112.ts
+#EXTINF:-1 tvg-name="Jovem Pan News 4K" tvg-logo="http://thorrex.com/images/1cd8c9455f7b030e1f95b27253dd070b.png" group-title="Canais | Notícias",Jovem Pan News 4K
+http://thorrex.com:80/704571/9njPDS/134021.ts
+#EXTINF:-1 tvg-name="Jovem Pan News FHD" tvg-logo="http://thorrex.com/images/1cd8c9455f7b030e1f95b27253dd070b.png" group-title="Canais | Notícias",Jovem Pan News FHD
+http://thorrex.com:80/704571/9njPDS/134023.ts
+#EXTINF:-1 tvg-name="Jovem Pan News FHD [H265]" tvg-logo="https://i.imgur.com/2FLFlC5.png" group-title="Canais | Notícias",Jovem Pan News FHD [H265]
+http://thorrex.com:80/704571/9njPDS/134022.ts
+#EXTINF:-1 timeshift="7" tvg-name="Jovem Pan News HD" tvg-logo="http://thorrex.com/images/1cd8c9455f7b030e1f95b27253dd070b.png" group-title="Canais | Notícias",Jovem Pan News HD
+http://thorrex.com:80/704571/9njPDS/134024.ts
+#EXTINF:-1 tvg-name="Jovem Pan News SD" tvg-logo="http://thorrex.com/images/1cd8c9455f7b030e1f95b27253dd070b.png" group-title="Canais | Notícias",Jovem Pan News SD
+http://thorrex.com:80/704571/9njPDS/134025.ts
+#EXTINF:-1 tvg-name="Record News 4K" tvg-logo="http://thorrex.com/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News 4K
+http://thorrex.com:80/704571/9njPDS/178523.ts
+#EXTINF:-1 tvg-name="Record News FHD" tvg-logo="http://thorrex.com/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News FHD
+http://thorrex.com:80/704571/9njPDS/72271.ts
+#EXTINF:-1 tvg-name="Record News FHD [H265]" tvg-logo="http://thorrex.com/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News FHD [H265]
+http://thorrex.com:80/704571/9njPDS/178522.ts
+#EXTINF:-1 timeshift="7" tvg-name="Record News HD" tvg-logo="http://thorrex.com/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News HD
+http://thorrex.com:80/704571/9njPDS/72272.ts
+#EXTINF:-1 tvg-name="Record News SD" tvg-logo="http://thorrex.com/images/2449a2b4976db3d6d8efdbd249a40971.png" group-title="Canais | Notícias",Record News SD
+http://thorrex.com:80/704571/9njPDS/72273.ts
+#EXTINF:-1 tvg-name="TV Gazeta SP SD" tvg-logo="http://thorrex.com/images/2baf5152b328307749ffbafedb684497.png" group-title="Canais | Notícias",TV Gazeta SP SD
+http://thorrex.com:80/704571/9njPDS/104918.ts
+#EXTINF:-1 tvg-name="CNBC Brasil FHD" tvg-logo="" group-title="Canais | Notícias",CNBC Brasil FHD
+http://thorrex.com:80/704571/9njPDS/295477.ts
+#EXTINF:-1 timeshift="7" tvg-name="CNBC Brasil HD" tvg-logo="" group-title="Canais | Notícias",CNBC Brasil HD
+http://thorrex.com:80/704571/9njPDS/295478.ts
+#EXTINF:-1 tvg-name="CNBC Brasil SD" tvg-logo="" group-title="Canais | Notícias",CNBC Brasil SD
+http://thorrex.com:80/704571/9njPDS/295479.ts
+#EXTINF:-1 tvg-name="CNBC Brasil 4K" tvg-logo="" group-title="Canais | Notícias",CNBC Brasil 4K
+http://thorrex.com:80/704571/9njPDS/295480.ts
+#EXTINF:-1 tvg-name="CNN Brasil Money FHD" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money FHD
+http://thorrex.com:80/704571/9njPDS/295482.ts
+#EXTINF:-1 timeshift="7" tvg-name="CNN Brasil Money HD" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money HD
+http://thorrex.com:80/704571/9njPDS/295483.ts
+#EXTINF:-1 tvg-name="CNN Brasil Money SD" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money SD
+http://thorrex.com:80/704571/9njPDS/295484.ts
+#EXTINF:-1 tvg-name="CNN Brasil Money FHD [H265]" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money FHD [H265]
+http://thorrex.com:80/704571/9njPDS/295485.ts
+#EXTINF:-1 tvg-name="CNN Brasil Money 4K" tvg-logo="" group-title="Canais | Notícias",CNN Brasil Money 4K
+http://thorrex.com:80/704571/9njPDS/295486.ts
+#EXTINF:-1 tvg-name="CNBC Brasil FHD [H265]" tvg-logo="" group-title="Canais | Notícias",CNBC Brasil FHD [H265]
+http://thorrex.com:80/704571/9njPDS/295481.ts
+#EXTINF:-1 tvg-name="Cartoon Network 4K" tvg-logo="http://thorrex.com/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network 4K
+http://thorrex.com:80/704571/9njPDS/71830.ts
+#EXTINF:-1 tvg-name="Cartoon Network FHD" tvg-logo="http://thorrex.com/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network FHD
+http://thorrex.com:80/704571/9njPDS/71828.ts
+#EXTINF:-1 tvg-name="Cartoon Network FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71829.ts
+#EXTINF:-1 timeshift="7" tvg-name="Cartoon Network HD" tvg-logo="http://thorrex.com/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network HD
+http://thorrex.com:80/704571/9njPDS/71831.ts
+#EXTINF:-1 tvg-name="Cartoon Network SD" tvg-logo="http://thorrex.com/static/logos/canais/cartoon.png" group-title="Canais | Infantis",Cartoon Network SD
+http://thorrex.com:80/704571/9njPDS/71832.ts
+#EXTINF:-1 tvg-name="Cartoonito 4K" tvg-logo="http://thorrex.com/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito 4K
+http://thorrex.com:80/704571/9njPDS/90644.ts
+#EXTINF:-1 tvg-name="Cartoonito FHD" tvg-logo="http://thorrex.com/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito FHD
+http://thorrex.com:80/704571/9njPDS/71812.ts
+#EXTINF:-1 tvg-name="Cartoonito FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71813.ts
+#EXTINF:-1 tvg-name="Cartoonito HD" tvg-logo="http://thorrex.com/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito HD
+http://thorrex.com:80/704571/9njPDS/71814.ts
+#EXTINF:-1 tvg-name="Cartoonito SD" tvg-logo="http://thorrex.com/static/logos/canais/boomerang.png" group-title="Canais | Infantis",Cartoonito SD
+http://thorrex.com:80/704571/9njPDS/71815.ts
+#EXTINF:-1 tvg-name="Discovery Kids 4K" tvg-logo="http://thorrex.com/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids 4K
+http://thorrex.com:80/704571/9njPDS/90250.ts
+#EXTINF:-1 tvg-name="Discovery Kids FHD" tvg-logo="http://thorrex.com/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids FHD
+http://thorrex.com:80/704571/9njPDS/71871.ts
+#EXTINF:-1 tvg-name="Discovery Kids FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids FHD [H265]
+http://thorrex.com:80/704571/9njPDS/71872.ts
+#EXTINF:-1 timeshift="7" tvg-name="Discovery Kids HD" tvg-logo="http://thorrex.com/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids HD
+http://thorrex.com:80/704571/9njPDS/71873.ts
+#EXTINF:-1 tvg-name="Discovery Kids SD" tvg-logo="http://thorrex.com/static/logos/canais/discoverykids.png" group-title="Canais | Infantis",Discovery Kids SD
+http://thorrex.com:80/704571/9njPDS/71874.ts
+#EXTINF:-1 tvg-name="Gloob 4K" tvg-logo="http://thorrex.com/static/logos/canais/gloob.png" group-title="Canais | Infantis",Gloob 4K
+http://thorrex.com:80/704571/9njPDS/103498.ts
+#EXTINF:-1 tvg-name="Gloob FHD" tvg-logo="http://thorrex.com/static/logos/canais/gloob.png" group-title="Canais | Infantis",Gloob FHD
+http://thorrex.com:80/704571/9njPDS/131153.ts
+#EXTINF:-1 tvg-name="Gloob FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/gloob.png" group-title="Canais | Infantis",Gloob FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72099.ts
+#EXTINF:-1 tvg-name="Gloob HD" tvg-logo="http://thorrex.com/static/logos/canais/gloob.png" group-title="Canais | Infantis",Gloob HD
+http://thorrex.com:80/704571/9njPDS/72100.ts
+#EXTINF:-1 tvg-name="Gloob SD" tvg-logo="http://thorrex.com/static/logos/canais/gloob.png" group-title="Canais | Infantis",Gloob SD
+http://thorrex.com:80/704571/9njPDS/131117.ts
+#EXTINF:-1 tvg-name="Gloobinho 4K" tvg-logo="http://acstatic.co/logos/canais/gloobinho.png" group-title="Canais | Infantis",Gloobinho 4K
+http://thorrex.com:80/704571/9njPDS/103497.ts
+#EXTINF:-1 tvg-name="Gloobinho FHD" tvg-logo="http://acstatic.co/logos/canais/gloobinho.png" group-title="Canais | Infantis",Gloobinho FHD
+http://thorrex.com:80/704571/9njPDS/90631.ts
+#EXTINF:-1 tvg-name="Gloobinho FHD [H265]" tvg-logo="http://acstatic.co/logos/canais/gloobinho.png" group-title="Canais | Infantis",Gloobinho FHD [H265]
+http://thorrex.com:80/704571/9njPDS/90630.ts
+#EXTINF:-1 tvg-name="Gloobinho HD" tvg-logo="http://acstatic.co/logos/canais/gloobinho.png" group-title="Canais | Infantis",Gloobinho HD
+http://thorrex.com:80/704571/9njPDS/90629.ts
+#EXTINF:-1 tvg-name="Gloobinho SD" tvg-logo="http://acstatic.co/logos/canais/gloobinho.png" group-title="Canais | Infantis",Gloobinho SD
+http://thorrex.com:80/704571/9njPDS/131173.ts
+#EXTINF:-1 tvg-name="TV Ra Tim Bum 4K" tvg-logo="http://thorrex.com/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra Tim Bum 4K
+http://thorrex.com:80/704571/9njPDS/103458.ts
+#EXTINF:-1 tvg-name="TV Ra-Tim-Bum FHD" tvg-logo="http://thorrex.com/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra-Tim-Bum FHD
+http://thorrex.com:80/704571/9njPDS/72412.ts
+#EXTINF:-1 tvg-name="TV Ra-Tim-Bum FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra-Tim-Bum FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72413.ts
+#EXTINF:-1 tvg-name="TV Ra-Tim-Bum HD" tvg-logo="http://thorrex.com/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra-Tim-Bum HD
+http://thorrex.com:80/704571/9njPDS/72414.ts
+#EXTINF:-1 tvg-name="TV Ra-Tim-Bum SD" tvg-logo="http://thorrex.com/static/logos/canais/ratimbum.png" group-title="Canais | Infantis",TV Ra-Tim-Bum SD
+http://thorrex.com:80/704571/9njPDS/72415.ts
+#EXTINF:-1 tvg-name="Zoomoo 4K" tvg-logo="" group-title="Canais | Infantis",Zoomoo 4K
+http://thorrex.com:80/704571/9njPDS/178533.ts
+#EXTINF:-1 tvg-name="Zoomoo FHD" tvg-logo="http://thorrex.com/images/5dab2df694584172699383cdb1100c18.jpg" group-title="Canais | Infantis",Zoomoo FHD
+http://thorrex.com:80/704571/9njPDS/104934.ts
+#EXTINF:-1 tvg-name="Zoomoo FHD [H265]" tvg-logo="http://thorrex.com/images/5dab2df694584172699383cdb1100c18.jpg" group-title="Canais | Infantis",Zoomoo FHD [H265]
+http://thorrex.com:80/704571/9njPDS/104937.ts
+#EXTINF:-1 tvg-name="Zoomoo HD" tvg-logo="http://thorrex.com/images/5dab2df694584172699383cdb1100c18.jpg" group-title="Canais | Infantis",Zoomoo HD
+http://thorrex.com:80/704571/9njPDS/104935.ts
+#EXTINF:-1 tvg-name="Zoomoo SD" tvg-logo="http://thorrex.com/images/5dab2df694584172699383cdb1100c18.jpg" group-title="Canais | Infantis",Zoomoo SD
+http://thorrex.com:80/704571/9njPDS/104936.ts
+#EXTINF:-1 tvg-name="Adult Swim FHD" tvg-logo="" group-title="Canais | Infantis",Adult Swim FHD
+http://thorrex.com:80/704571/9njPDS/251957.ts
+#EXTINF:-1 tvg-name="Adult Swim HD" tvg-logo="" group-title="Canais | Infantis",Adult Swim HD
+http://thorrex.com:80/704571/9njPDS/251958.ts
+#EXTINF:-1 tvg-name="Adult Swim SD" tvg-logo="" group-title="Canais | Infantis",Adult Swim SD
+http://thorrex.com:80/704571/9njPDS/251959.ts
+#EXTINF:-1 tvg-name="Adult Swim 4K" tvg-logo="" group-title="Canais | Infantis",Adult Swim 4K
+http://thorrex.com:80/704571/9njPDS/251960.ts
+#EXTINF:-1 tvg-name="Adult Swim H265" tvg-logo="" group-title="Canais | Infantis",Adult Swim H265
+http://thorrex.com:80/704571/9njPDS/251961.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Blumenau FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Blumenau FHD
+http://thorrex.com:80/704571/9njPDS/72004.ts
+#EXTINF:-1 timeshift="7" tvg-name="Globo NSC TV Blumenau HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Blumenau HD
+http://thorrex.com:80/704571/9njPDS/72005.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Blumenau SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Blumenau SD
+http://thorrex.com:80/704571/9njPDS/131192.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Centro Oeste FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Centro Oeste FHD
+http://thorrex.com:80/704571/9njPDS/135432.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Centro Oeste HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Centro Oeste HD
+http://thorrex.com:80/704571/9njPDS/135433.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Centro Oeste SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Centro Oeste SD
+http://thorrex.com:80/704571/9njPDS/135434.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Chapeco FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Chapeco FHD
+http://thorrex.com:80/704571/9njPDS/131174.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Chapeco HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Chapeco HD
+http://thorrex.com:80/704571/9njPDS/72008.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Chapeco SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Chapeco SD
+http://thorrex.com:80/704571/9njPDS/131190.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Criciuma FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Criciuma FHD
+http://thorrex.com:80/704571/9njPDS/135426.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Criciuma HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Criciuma HD
+http://thorrex.com:80/704571/9njPDS/135427.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Criciuma SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Criciuma SD
+http://thorrex.com:80/704571/9njPDS/135428.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Florianopolis FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Florianopolis FHD
+http://thorrex.com:80/704571/9njPDS/72010.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Florianopolis HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Florianopolis HD
+http://thorrex.com:80/704571/9njPDS/131183.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Florianopolis SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Florianopolis SD
+http://thorrex.com:80/704571/9njPDS/131144.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Joinville FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Joinville FHD
+http://thorrex.com:80/704571/9njPDS/91034.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Joinville HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Joinville HD
+http://thorrex.com:80/704571/9njPDS/131167.ts
+#EXTINF:-1 tvg-name="Globo NSC TV Joinville SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo NSC TV Joinville SD
+http://thorrex.com:80/704571/9njPDS/91032.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Caxias do Sul FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Caxias do Sul FHD
+http://thorrex.com:80/704571/9njPDS/131160.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Caxias do Sul HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Caxias do Sul HD
+http://thorrex.com:80/704571/9njPDS/72014.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Caxias do Sul SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Caxias do Sul SD
+http://thorrex.com:80/704571/9njPDS/131130.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Passo Fundo FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Passo Fundo FHD
+http://thorrex.com:80/704571/9njPDS/133064.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Passo Fundo HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Passo Fundo HD
+http://thorrex.com:80/704571/9njPDS/133065.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Passo Fundo SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Passo Fundo SD
+http://thorrex.com:80/704571/9njPDS/133066.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Pelotas FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Pelotas FHD
+http://thorrex.com:80/704571/9njPDS/72617.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Pelotas HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Pelotas HD
+http://thorrex.com:80/704571/9njPDS/131121.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Pelotas SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Pelotas SD
+http://thorrex.com:80/704571/9njPDS/131207.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Porto Alegre FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Porto Alegre FHD
+http://thorrex.com:80/704571/9njPDS/131102.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Porto Alegre HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Porto Alegre HD
+http://thorrex.com:80/704571/9njPDS/72017.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Porto Alegre SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Porto Alegre SD
+http://thorrex.com:80/704571/9njPDS/131198.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Maria FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Maria FHD
+http://thorrex.com:80/704571/9njPDS/135423.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Maria HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Maria HD
+http://thorrex.com:80/704571/9njPDS/135424.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Maria SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Maria SD
+http://thorrex.com:80/704571/9njPDS/135425.ts
+#EXTINF:-1 tvg-name="Globo RPC Cascavel FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Cascavel FHD
+http://thorrex.com:80/704571/9njPDS/133058.ts
+#EXTINF:-1 tvg-name="Globo RPC Cascavel HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Cascavel HD
+http://thorrex.com:80/704571/9njPDS/133059.ts
+#EXTINF:-1 tvg-name="Globo RPC Cascavel SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Cascavel SD
+http://thorrex.com:80/704571/9njPDS/133060.ts
+#EXTINF:-1 tvg-name="Globo RPC Londrina FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Londrina FHD
+http://thorrex.com:80/704571/9njPDS/133061.ts
+#EXTINF:-1 tvg-name="Globo RPC Londrina HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Londrina HD
+http://thorrex.com:80/704571/9njPDS/133062.ts
+#EXTINF:-1 tvg-name="Globo RPC Londrina SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Londrina SD
+http://thorrex.com:80/704571/9njPDS/133063.ts
+#EXTINF:-1 tvg-name="Globo RPC Paranavai FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Paranavai FHD
+http://thorrex.com:80/704571/9njPDS/72028.ts
+#EXTINF:-1 tvg-name="Globo RPC Paranavai HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Paranavai HD
+http://thorrex.com:80/704571/9njPDS/131170.ts
+#EXTINF:-1 tvg-name="Globo RPC Paranavai SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC Paranavai SD
+http://thorrex.com:80/704571/9njPDS/131197.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Curitiba FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Curitiba FHD
+http://thorrex.com:80/704571/9njPDS/131199.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Curitiba HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Curitiba HD
+http://thorrex.com:80/704571/9njPDS/72626.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Curitiba SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Curitiba SD
+http://thorrex.com:80/704571/9njPDS/131127.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Foz do Iguacu FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Foz do Iguacu FHD
+http://thorrex.com:80/704571/9njPDS/131149.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Foz do Iguacu HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Foz do Iguacu HD
+http://thorrex.com:80/704571/9njPDS/72033.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Foz do Iguacu SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Foz do Iguacu SD
+http://thorrex.com:80/704571/9njPDS/131206.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Maringa FHD" tvg-logo="http://thorrex.com/images/37974de0d1d16f3b56bec27eca38a765.png" group-title="Canais | Globos Sul",Globo RPC TV Maringa FHD
+http://thorrex.com:80/704571/9njPDS/131101.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Maringa HD" tvg-logo="http://thorrex.com/images/37974de0d1d16f3b56bec27eca38a765.png" group-title="Canais | Globos Sul",Globo RPC TV Maringa HD
+http://thorrex.com:80/704571/9njPDS/96888.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Maringa SD" tvg-logo="http://thorrex.com/images/37974de0d1d16f3b56bec27eca38a765.png" group-title="Canais | Globos Sul",Globo RPC TV Maringa SD
+http://thorrex.com:80/704571/9njPDS/131125.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Ponta Grossa FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Ponta Grossa FHD
+http://thorrex.com:80/704571/9njPDS/131133.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Ponta Grossa HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Ponta Grossa HD
+http://thorrex.com:80/704571/9njPDS/72037.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Ponta Grossa SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Ponta Grossa SD
+http://thorrex.com:80/704571/9njPDS/131189.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Cruz Alta FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Cruz Alta FHD
+http://thorrex.com:80/704571/9njPDS/218827.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Cruz do Sul FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Cruz do Sul FHD
+http://thorrex.com:80/704571/9njPDS/306607.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Cruz do Sul HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Cruz do Sul HD
+http://thorrex.com:80/704571/9njPDS/306608.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Cruz do Sul SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Cruz do Sul SD
+http://thorrex.com:80/704571/9njPDS/306609.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Guarapuava FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Guarapuava FHD
+http://thorrex.com:80/704571/9njPDS/306674.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Guarapuava HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Guarapuava HD
+http://thorrex.com:80/704571/9njPDS/306675.ts
+#EXTINF:-1 tvg-name="Globo RPC TV Guarapuava SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RPC TV Guarapuava SD
+http://thorrex.com:80/704571/9njPDS/306676.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Uruguaiana FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Uruguaiana FHD
+http://thorrex.com:80/704571/9njPDS/306677.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Uruguaiana HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Uruguaiana HD
+http://thorrex.com:80/704571/9njPDS/306678.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Uruguaiana SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Uruguaiana SD
+http://thorrex.com:80/704571/9njPDS/306679.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Rosa FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Rosa FHD
+http://thorrex.com:80/704571/9njPDS/306680.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Rosa HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Rosa HD
+http://thorrex.com:80/704571/9njPDS/306681.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Santa Rosa SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Santa Rosa SD
+http://thorrex.com:80/704571/9njPDS/306682.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Erechim FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Erechim FHD
+http://thorrex.com:80/704571/9njPDS/306683.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Erechim HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Erechim HD
+http://thorrex.com:80/704571/9njPDS/306684.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Erechim SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Erechim SD
+http://thorrex.com:80/704571/9njPDS/306685.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Cruz Alta HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Cruz Alta HD
+http://thorrex.com:80/704571/9njPDS/306686.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Cruz Alta SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Cruz Alta SD
+http://thorrex.com:80/704571/9njPDS/306687.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Bage FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Bage FHD
+http://thorrex.com:80/704571/9njPDS/306749.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Bage HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Bage HD
+http://thorrex.com:80/704571/9njPDS/306750.ts
+#EXTINF:-1 tvg-name="Globo RBS TV Bage SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo RBS TV Bage SD
+http://thorrex.com:80/704571/9njPDS/306752.ts
+#EXTINF:-1 tvg-name="Globo TV Alvorada do Sul FHD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo TV Alvorada do Sul FHD
+http://thorrex.com:80/704571/9njPDS/350078.ts
+#EXTINF:-1 tvg-name="Globo TV Alvorada do Sul HD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo TV Alvorada do Sul HD
+http://thorrex.com:80/704571/9njPDS/350079.ts
+#EXTINF:-1 tvg-name="Globo TV Alvorada do Sul SD" tvg-logo="http://thorrex.com/static/logos/canais/globo.png" group-title="Canais | Globos Sul",Globo TV Alvorada do Sul SD
+http://thorrex.com:80/704571/9njPDS/350080.ts
+#EXTINF:-1 tvg-name="HBO 2 4K" tvg-logo="http://thorrex.com/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 4K
+http://thorrex.com:80/704571/9njPDS/90246.ts
+#EXTINF:-1 tvg-name="HBO 2 FHD" tvg-logo="http://thorrex.com/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 FHD
+http://thorrex.com:80/704571/9njPDS/72110.ts
+#EXTINF:-1 tvg-name="HBO 2 FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72111.ts
+#EXTINF:-1 tvg-name="HBO 2 HD" tvg-logo="http://thorrex.com/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 HD
+http://thorrex.com:80/704571/9njPDS/72112.ts
+#EXTINF:-1 tvg-name="HBO 2 SD" tvg-logo="http://thorrex.com/static/logos/canais/hbo2.png" group-title="Canais | HBO",HBO 2 SD
+http://thorrex.com:80/704571/9njPDS/72113.ts
+#EXTINF:-1 tvg-name="HBO 4K" tvg-logo="http://thorrex.com/static/logos/canais/hbo.png" group-title="Canais | HBO",HBO 4K
+http://thorrex.com:80/704571/9njPDS/90247.ts
+#EXTINF:-1 tvg-name="HBO Family 4K" tvg-logo="http://thorrex.com/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family 4K
+http://thorrex.com:80/704571/9njPDS/90637.ts
+#EXTINF:-1 tvg-name="HBO Family FHD" tvg-logo="http://thorrex.com/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family FHD
+http://thorrex.com:80/704571/9njPDS/72114.ts
+#EXTINF:-1 tvg-name="HBO Family FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72115.ts
+#EXTINF:-1 tvg-name="HBO Family HD" tvg-logo="http://thorrex.com/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family HD
+http://thorrex.com:80/704571/9njPDS/72116.ts
+#EXTINF:-1 tvg-name="HBO Family SD" tvg-logo="http://thorrex.com/static/logos/canais/hbofamily.png" group-title="Canais | HBO",HBO Family SD
+http://thorrex.com:80/704571/9njPDS/72117.ts
+#EXTINF:-1 tvg-name="HBO FHD" tvg-logo="http://thorrex.com/static/logos/canais/hbo.png" group-title="Canais | HBO",HBO FHD
+http://thorrex.com:80/704571/9njPDS/72118.ts
+#EXTINF:-1 tvg-name="HBO FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/hbo.png" group-title="Canais | HBO",HBO FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72119.ts
+#EXTINF:-1 timeshift="7" tvg-name="HBO HD" tvg-logo="http://thorrex.com/static/logos/canais/hbo.png" group-title="Canais | HBO",HBO HD
+http://thorrex.com:80/704571/9njPDS/72120.ts
+#EXTINF:-1 tvg-name="HBO MUNDI 4K" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO MUNDI 4K
+http://thorrex.com:80/704571/9njPDS/103496.ts
+#EXTINF:-1 tvg-name="HBO Mundi FHD" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO Mundi FHD
+http://thorrex.com:80/704571/9njPDS/72121.ts
+#EXTINF:-1 tvg-name="HBO Mundi FHD [H265]" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO Mundi FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72122.ts
+#EXTINF:-1 tvg-name="HBO Mundi HD" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO Mundi HD
+http://thorrex.com:80/704571/9njPDS/72123.ts
+#EXTINF:-1 tvg-name="HBO Mundi SD" tvg-logo="https://i.imgur.com/plzN5Pl.png" group-title="Canais | HBO",HBO Mundi SD
+http://thorrex.com:80/704571/9njPDS/72124.ts
+#EXTINF:-1 tvg-name="HBO Plus 4K" tvg-logo="http://thorrex.com/static/logos/canais/hboplus.png" group-title="Canais | HBO",HBO Plus 4K
+http://thorrex.com:80/704571/9njPDS/90635.ts
+#EXTINF:-1 tvg-name="HBO Plus FHD" tvg-logo="http://thorrex.com/static/logos/canais/hboplus.png" group-title="Canais | HBO",HBO Plus FHD
+http://thorrex.com:80/704571/9njPDS/72125.ts
+#EXTINF:-1 tvg-name="HBO Plus FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/hboplus.png" group-title="Canais | HBO",HBO Plus FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72126.ts
+#EXTINF:-1 timeshift="7" tvg-name="HBO Plus HD" tvg-logo="http://thorrex.com/static/logos/canais/hboplus.png" group-title="Canais | HBO",HBO Plus HD
+http://thorrex.com:80/704571/9njPDS/72127.ts
+#EXTINF:-1 tvg-name="HBO Plus SD" tvg-logo="http://thorrex.com/static/logos/canais/hboplus.png" group-title="Canais | HBO",HBO Plus SD
+http://thorrex.com:80/704571/9njPDS/72128.ts
+#EXTINF:-1 tvg-name="HBO POP 4K" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO POP 4K
+http://thorrex.com:80/704571/9njPDS/103495.ts
+#EXTINF:-1 tvg-name="HBO Pop FHD" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO Pop FHD
+http://thorrex.com:80/704571/9njPDS/72129.ts
+#EXTINF:-1 tvg-name="HBO Pop FHD [H265]" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO Pop FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72130.ts
+#EXTINF:-1 tvg-name="HBO Pop HD" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO Pop HD
+http://thorrex.com:80/704571/9njPDS/72131.ts
+#EXTINF:-1 tvg-name="HBO Pop SD" tvg-logo="https://i.imgur.com/LFACM3J.png" group-title="Canais | HBO",HBO Pop SD
+http://thorrex.com:80/704571/9njPDS/72132.ts
+#EXTINF:-1 tvg-name="HBO SD" tvg-logo="http://thorrex.com/static/logos/canais/hbo.png" group-title="Canais | HBO",HBO SD
+http://thorrex.com:80/704571/9njPDS/72133.ts
+#EXTINF:-1 tvg-name="HBO Signature 4K" tvg-logo="http://thorrex.com/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature 4K
+http://thorrex.com:80/704571/9njPDS/103494.ts
+#EXTINF:-1 tvg-name="HBO Signature FHD" tvg-logo="http://thorrex.com/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature FHD
+http://thorrex.com:80/704571/9njPDS/72134.ts
+#EXTINF:-1 tvg-name="HBO Signature FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72135.ts
+#EXTINF:-1 tvg-name="HBO Signature HD" tvg-logo="http://thorrex.com/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature HD
+http://thorrex.com:80/704571/9njPDS/72136.ts
+#EXTINF:-1 tvg-name="HBO Signature SD" tvg-logo="http://thorrex.com/static/logos/canais/hbosignature.png" group-title="Canais | HBO",HBO Signature SD
+http://thorrex.com:80/704571/9njPDS/72137.ts
+#EXTINF:-1 tvg-name="HBO Xtreme 4K" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme 4K
+http://thorrex.com:80/704571/9njPDS/90636.ts
+#EXTINF:-1 tvg-name="HBO Xtreme FHD" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme FHD
+http://thorrex.com:80/704571/9njPDS/72138.ts
+#EXTINF:-1 tvg-name="HBO Xtreme FHD [H265]" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72139.ts
+#EXTINF:-1 tvg-name="HBO Xtreme HD" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme HD
+http://thorrex.com:80/704571/9njPDS/72140.ts
+#EXTINF:-1 tvg-name="HBO Xtreme SD" tvg-logo="https://i.imgur.com/K9TvnMc.png" group-title="Canais | HBO",HBO Xtreme SD
+http://thorrex.com:80/704571/9njPDS/72141.ts
+#EXTINF:-1 tvg-name="RecordTV Itapoan FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Itapoan FHD
+http://thorrex.com:80/704571/9njPDS/157406.ts
+#EXTINF:-1 tvg-name="RecordTV Itapoan HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Itapoan HD
+http://thorrex.com:80/704571/9njPDS/72284.ts
+#EXTINF:-1 tvg-name="RecordTV Itapoan SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Itapoan SD
+http://thorrex.com:80/704571/9njPDS/72285.ts
+#EXTINF:-1 tvg-name="RecordTV RJ FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV RJ FHD
+http://thorrex.com:80/704571/9njPDS/106638.ts
+#EXTINF:-1 timeshift="7" tvg-name="RecordTV RJ HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV RJ HD
+http://thorrex.com:80/704571/9njPDS/72594.ts
+#EXTINF:-1 tvg-name="RecordTV RJ SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV RJ SD
+http://thorrex.com:80/704571/9njPDS/96526.ts
+#EXTINF:-1 tvg-name="RecordTV SP FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV SP FHD
+http://thorrex.com:80/704571/9njPDS/77654.ts
+#EXTINF:-1 tvg-name="RecordTV SP FHD [H265]" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV SP FHD [H265]
+http://thorrex.com:80/704571/9njPDS/72595.ts
+#EXTINF:-1 timeshift="7" tvg-name="RecordTV SP HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV SP HD
+http://thorrex.com:80/704571/9njPDS/72973.ts
+#EXTINF:-1 tvg-name="RecordTV SP SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV SP SD
+http://thorrex.com:80/704571/9njPDS/96522.ts
+#EXTINF:-1 tvg-name="TV Cidade - RecordTV 4K" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",TV Cidade - RecordTV 4K
+http://thorrex.com:80/704571/9njPDS/103462.ts
+#EXTINF:-1 tvg-name="TV Cidade RecordTV FHD" tvg-logo="https://imgur.com/DRX0wcK" group-title="Canais | RecordTV",TV Cidade RecordTV FHD
+http://thorrex.com:80/704571/9njPDS/92666.ts
+#EXTINF:-1 tvg-name="TV Cidade - RecordTV FHD [H265]" tvg-logo="https://imgur.com/DRX0wcK" group-title="Canais | RecordTV",TV Cidade - RecordTV FHD [H265]
+http://thorrex.com:80/704571/9njPDS/92667.ts
+#EXTINF:-1 tvg-name="TV Cidade RecordTV HD" tvg-logo="https://imgur.com/DRX0wcK" group-title="Canais | RecordTV",TV Cidade RecordTV HD
+http://thorrex.com:80/704571/9njPDS/92668.ts
+#EXTINF:-1 tvg-name="TV Cidade RecordTV SD" tvg-logo="https://imgur.com/DRX0wcK" group-title="Canais | RecordTV",TV Cidade RecordTV SD
+http://thorrex.com:80/704571/9njPDS/92669.ts
+#EXTINF:-1 tvg-name="RecordTV Vila Real FHD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV Vila Real FHD
+http://thorrex.com:80/704571/9njPDS/218785.ts
+#EXTINF:-1 tvg-name="RecordTV Vila Real HD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV Vila Real HD
+http://thorrex.com:80/704571/9njPDS/218786.ts
+#EXTINF:-1 tvg-name="RecordTV Thathi Campinas FHD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV Thathi Campinas FHD
+http://thorrex.com:80/704571/9njPDS/218787.ts
+#EXTINF:-1 tvg-name="RecordTV Thathi Campinas HD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV Thathi Campinas HD
+http://thorrex.com:80/704571/9njPDS/218788.ts
+#EXTINF:-1 tvg-name="RecordTV SIC Rondonia FHD" tvg-logo="http://fanc.tmsimg.com/assets/s104761_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV SIC Rondonia FHD
+http://thorrex.com:80/704571/9njPDS/218789.ts
+#EXTINF:-1 tvg-name="RecordTV RJ Interior FHD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV RJ Interior FHD
+http://thorrex.com:80/704571/9njPDS/218792.ts
+#EXTINF:-1 tvg-name="RecordTV RJ Interior HD" tvg-logo="http://fanc.tmsimg.com/assets/s76624_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV RJ Interior HD
+http://thorrex.com:80/704571/9njPDS/218793.ts
+#EXTINF:-1 tvg-name="RecordTV Rio Preto FHD" tvg-logo="http://fanc.tmsimg.com/assets/s76737_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Rio Preto FHD
+http://thorrex.com:80/704571/9njPDS/218794.ts
+#EXTINF:-1 tvg-name="RecordTV Rio Preto HD" tvg-logo="http://fanc.tmsimg.com/assets/s76737_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Rio Preto HD
+http://thorrex.com:80/704571/9njPDS/218795.ts
+#EXTINF:-1 tvg-name="RecordTV Paranaiba de Uberlandia FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paranaiba de Uberlandia FHD
+http://thorrex.com:80/704571/9njPDS/218796.ts
+#EXTINF:-1 tvg-name="RecordTV Paranaiba de Uberlandia HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paranaiba de Uberlandia HD
+http://thorrex.com:80/704571/9njPDS/218797.ts
+#EXTINF:-1 tvg-name="RecordTV Litoral Vale do Parnaiba FHD" tvg-logo="http://fanc.tmsimg.com/assets/s104761_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Litoral Vale do Parnaiba FHD
+http://thorrex.com:80/704571/9njPDS/218798.ts
+#EXTINF:-1 tvg-name="RecordTV Litoral Vale do Parnaiba HD" tvg-logo="http://fanc.tmsimg.com/assets/s104761_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Litoral Vale do Parnaiba HD
+http://thorrex.com:80/704571/9njPDS/218815.ts
+#EXTINF:-1 tvg-name="RecordTV Goias FHD" tvg-logo="http://fanc.tmsimg.com/assets/s104205_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Goias FHD
+http://thorrex.com:80/704571/9njPDS/218822.ts
+#EXTINF:-1 tvg-name="RecordTV Goias HD" tvg-logo="http://fanc.tmsimg.com/assets/s104205_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV Goias HD
+http://thorrex.com:80/704571/9njPDS/218823.ts
+#EXTINF:-1 tvg-name="RecordTV RS HD" tvg-logo="http://thorrex.com/images/772255b867c746a532039ecd6dbc6a72.png" group-title="Canais | RecordTV",RecordTV RS HD
+http://thorrex.com:80/704571/9njPDS/72974.ts
+#EXTINF:-1 tvg-name="RecordTV RS FHD" tvg-logo="http://fanc.tmsimg.com/assets/s76674_ll_h3_aa.png" group-title="Canais | RecordTV",RecordTV RS FHD
+http://thorrex.com:80/704571/9njPDS/218791.ts
+#EXTINF:-1 tvg-name="RecordTV RS SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV RS SD
+http://thorrex.com:80/704571/9njPDS/72975.ts
+#EXTINF:-1 tvg-name="RecordTV Paranaiba Uberlandia SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paranaiba Uberlandia SD
+http://thorrex.com:80/704571/9njPDS/349916.ts
+#EXTINF:-1 tvg-name="RecordTV Ribeirao FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Ribeirao FHD
+http://thorrex.com:80/704571/9njPDS/350008.ts
+#EXTINF:-1 tvg-name="RecordTV Ribeirao HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Ribeirao HD
+http://thorrex.com:80/704571/9njPDS/350009.ts
+#EXTINF:-1 tvg-name="RecordTV Ribeirao SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Ribeirao SD
+http://thorrex.com:80/704571/9njPDS/350010.ts
+#EXTINF:-1 tvg-name="RecordTV Piaui A10 FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Piaui A10 FHD
+http://thorrex.com:80/704571/9njPDS/350011.ts
+#EXTINF:-1 tvg-name="RecordTV Piaui A10 HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Piaui A10 HD
+http://thorrex.com:80/704571/9njPDS/350012.ts
+#EXTINF:-1 tvg-name="RecordTV Piaui A10 SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Piaui A10 SD
+http://thorrex.com:80/704571/9njPDS/350013.ts
+#EXTINF:-1 tvg-name="RecordTV Leste FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Leste FHD
+http://thorrex.com:80/704571/9njPDS/350034.ts
+#EXTINF:-1 tvg-name="RecordTV Leste HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Leste HD
+http://thorrex.com:80/704571/9njPDS/350058.ts
+#EXTINF:-1 tvg-name="RecordTV Leste SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Leste SD
+http://thorrex.com:80/704571/9njPDS/350059.ts
+#EXTINF:-1 tvg-name="RecordTV Roraima FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Roraima FHD
+http://thorrex.com:80/704571/9njPDS/350060.ts
+#EXTINF:-1 tvg-name="RecordTV Roraima HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Roraima HD
+http://thorrex.com:80/704571/9njPDS/350061.ts
+#EXTINF:-1 tvg-name="RecordTV Roraima SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Roraima SD
+http://thorrex.com:80/704571/9njPDS/350062.ts
+#EXTINF:-1 tvg-name="RecordTV Paulista FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paulista FHD
+http://thorrex.com:80/704571/9njPDS/350063.ts
+#EXTINF:-1 tvg-name="RecordTV Paulista HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paulista HD
+http://thorrex.com:80/704571/9njPDS/350064.ts
+#EXTINF:-1 tvg-name="RecordTV Paulista SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paulista SD
+http://thorrex.com:80/704571/9njPDS/350065.ts
+#EXTINF:-1 tvg-name="RecordTV Paraiba TV Correio FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paraiba TV Correio FHD
+http://thorrex.com:80/704571/9njPDS/350066.ts
+#EXTINF:-1 tvg-name="RecordTV Paraiba TV Correio HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paraiba TV Correio HD
+http://thorrex.com:80/704571/9njPDS/350067.ts
+#EXTINF:-1 tvg-name="RecordTV Paraiba TV Correio SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Paraiba TV Correio SD
+http://thorrex.com:80/704571/9njPDS/350068.ts
+#EXTINF:-1 tvg-name="RecordTV Manaus FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Manaus FHD
+http://thorrex.com:80/704571/9njPDS/350069.ts
+#EXTINF:-1 tvg-name="RecordTV Manaus HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Manaus HD
+http://thorrex.com:80/704571/9njPDS/350070.ts
+#EXTINF:-1 tvg-name="RecordTV Manaus SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Manaus SD
+http://thorrex.com:80/704571/9njPDS/350071.ts
+#EXTINF:-1 tvg-name="RecordTV Guararapes FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Guararapes FHD
+http://thorrex.com:80/704571/9njPDS/350072.ts
+#EXTINF:-1 tvg-name="RecordTV Guararapes HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Guararapes HD
+http://thorrex.com:80/704571/9njPDS/350073.ts
+#EXTINF:-1 tvg-name="RecordTV Guararapes SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Guararapes SD
+http://thorrex.com:80/704571/9njPDS/350074.ts
+#EXTINF:-1 tvg-name="RecordTV Thathi Campinas FHD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Thathi Campinas FHD
+http://thorrex.com:80/704571/9njPDS/350090.ts
+#EXTINF:-1 tvg-name="RecordTV Thathi Campinas HD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Thathi Campinas HD
+http://thorrex.com:80/704571/9njPDS/350091.ts
+#EXTINF:-1 tvg-name="RecordTV Thathi Campinas SD" tvg-logo="http://thorrex.com/static/logos/canais/record.png" group-title="Canais | RecordTV",RecordTV Thathi Campinas SD
+http://thorrex.com:80/704571/9njPDS/350092.ts
+#EXTINF:-1 tvg-name="[11:00] Coventry City x Chelsea" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",[11:00] Coventry City x Chelsea
+http://thorrex.com:80/704571/9njPDS/317686.ts
+#EXTINF:-1 tvg-name="[13:00] Al-Nassr x Al-Wasl" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",[13:00] Al-Nassr x Al-Wasl
+http://thorrex.com:80/704571/9njPDS/317687.ts
+#EXTINF:-1 tvg-name="[13:30] Manchester United x Nottingham Forest" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",[13:30] Manchester United x Nottingham Forest
+http://thorrex.com:80/704571/9njPDS/317688.ts
+#EXTINF:-1 tvg-name="[16:00] Crystal Palace x Arsenal" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",[16:00] Crystal Palace x Arsenal
+http://thorrex.com:80/704571/9njPDS/317689.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317690.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317691.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317692.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317693.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317694.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317695.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/317696.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318080.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318081.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318082.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318083.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318084.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318085.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318086.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318606.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318607.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318608.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318609.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318610.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318611.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318612.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/318613.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/361372.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/361373.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/361374.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/362685.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/362686.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/362687.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/362688.ts
+#EXTINF:-1 tvg-name="Informações em Breve" tvg-logo="http://thorrex.com/static/logos/canais/jogos.png" group-title="Canais | Jogos do Dia",Informações em Breve
+http://thorrex.com:80/704571/9njPDS/362826.ts
