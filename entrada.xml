@@ -21,6 +21,14 @@
 </channel>
 
 <channel>
+<name>[COLOR red] == [/COLOR]ADDON [COLOR orange] AR[/COLOR][COLOR pink]ES[/COLOR] [COLOR violet] FAST [/COLOR] T.V PORT.[COLOR red] === [/COLOR]</name>
+<thumbnail>https://archive.org/download/aresfastfilmes/aresfasttv.jpg</thumbnail>
+<fanart>https://archive.org/download/aresfastfilmes/aresfasttv.jpg</fanart>
+<info>[COLOR red] Addon Ares Fast T.V On [/COLOR]</info>
+<externallink>https://raw.githubusercontent.com/addonfenix01/addonaresbrasil/refs/heads/main/canaisportuga.xml</externallink>
+</channel>
+   
+<channel>
 <name>[COLOR red] == [/COLOR]ADDON [COLOR orange] AR[/COLOR][COLOR pink]ES[/COLOR] [COLOR violet] FAST [/COLOR] FILMES [COLOR red] === [/COLOR]</name>
 <thumbnail>https://archive.org/download/aresfastfilmes/aresfastfilmes.jpg</thumbnail>
 <fanart>https://archive.org/download/aresfastfilmes/aresfastfilmes.jpg</fanart>
