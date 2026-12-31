@@ -1,0 +1,221 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVIReality.pt" tvg-name="Tvi Reality HD" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality HD
+http://zzzip.lat:80/65689527/29278256/2341186
+#EXTINF:-1 tvg-id="" tvg-name="Tvi Reality Camera 01" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Camera 01
+http://zzzip.lat:80/65689527/29278256/2341187
+#EXTINF:-1 tvg-id="" tvg-name="Tvi Reality Camera 02" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Camera 02
+http://zzzip.lat:80/65689527/29278256/2341188
+#EXTINF:-1 tvg-id="" tvg-name="Tvi Reality Camera 03" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Camera 03
+http://zzzip.lat:80/65689527/29278256/2341189
+#EXTINF:-1 tvg-id="" tvg-name="Tvi Reality Camera 04" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Camera 04
+http://zzzip.lat:80/65689527/29278256/2341190
+#EXTINF:-1 tvg-id="" tvg-name="Tvi Reality Mosaico HD" tvg-logo="http://top-logos.xyz/pt/tvireality.png" group-title="PORTUGAL | REALITY SHOWS",Tvi Reality Mosaico HD
+http://zzzip.lat:80/65689527/29278256/2341191
+#EXTINF:-1 tvg-id="CMTVPOR" tvg-name="Cmtv FHD" tvg-logo="http://top-logos.xyz/pt/cmtv.png" group-title="PORTUGAL | NOTÍCIAS",Cmtv FHD
+http://zzzip.lat:80/65689527/29278256/2341192
+#EXTINF:-1 tvg-id="CMTVPOR" tvg-name="Cmtv HD" tvg-logo="http://top-logos.xyz/pt/cmtv.png" group-title="PORTUGAL | NOTÍCIAS",Cmtv HD
+http://zzzip.lat:80/65689527/29278256/2341193
+#EXTINF:-1 tvg-id="CNBC.pt" tvg-name="Cnbc Europe HD" tvg-logo="http://top-logos.xyz/pt/cnbc.png" group-title="PORTUGAL | NOTÍCIAS",Cnbc Europe HD
+http://zzzip.lat:80/65689527/29278256/2341194
+#EXTINF:-1 tvg-id="br#cnn" tvg-name="Cnn HD" tvg-logo="http://top-logos.xyz/pt/cnn.png" group-title="PORTUGAL | NOTÍCIAS",Cnn HD
+http://zzzip.lat:80/65689527/29278256/2341195
+#EXTINF:-1 tvg-id="CNNPortugal" tvg-name="Cnn Portugal HD" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" group-title="PORTUGAL | NOTÍCIAS",Cnn Portugal HD
+http://zzzip.lat:80/65689527/29278256/2341196
+#EXTINF:-1 tvg-id="CNNPortugal" tvg-name="Cnn Portugall FHD" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" group-title="PORTUGAL | NOTÍCIAS",Cnn Portugall FHD
+http://zzzip.lat:80/65689527/29278256/2341197
+#EXTINF:-1 tvg-id="EURONEW" tvg-name="Euro News HD" tvg-logo="http://top-logos.xyz/pt/euronews.png" group-title="PORTUGAL | NOTÍCIAS",Euro News HD
+http://zzzip.lat:80/65689527/29278256/2341198
+#EXTINF:-1 tvg-id="NEWSN" tvg-name="News Now HD" tvg-logo="https://i.imgur.com/i8wWOtn.png" group-title="PORTUGAL | NOTÍCIAS",News Now HD
+http://zzzip.lat:80/65689527/29278256/2341199
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News HD" tvg-logo="http://top-logos.xyz/pt/recordnews.png" group-title="PORTUGAL | NOTÍCIAS",Record News HD
+http://zzzip.lat:80/65689527/29278256/2341200
+#EXTINF:-1 tvg-id="RTPNoticias.pt" tvg-name="Rtp Noticias HD" tvg-logo="https://i.imgur.com/ZtCm9wM.jpeg" group-title="PORTUGAL | NOTÍCIAS",Rtp Noticias HD
+http://zzzip.lat:80/65689527/29278256/2341201
+#EXTINF:-1 tvg-id="SICNoticias.pt" tvg-name="Sic Noticias FHD" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" group-title="PORTUGAL | NOTÍCIAS",Sic Noticias FHD
+http://zzzip.lat:80/65689527/29278256/2341202
+#EXTINF:-1 tvg-id="SICNoticias.pt" tvg-name="Sic Noticias HD" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" group-title="PORTUGAL | NOTÍCIAS",Sic Noticias HD
+http://zzzip.lat:80/65689527/29278256/2341203
+#EXTINF:-1 tvg-id="SKYNWMC" tvg-name="Sky News HD" tvg-logo="http://top-logos.xyz/pt/skynews.png" group-title="PORTUGAL | NOTÍCIAS",Sky News HD
+http://zzzip.lat:80/65689527/29278256/2341204
+#EXTINF:-1 tvg-id="24KITNL" tvg-name="24 Kitchen HD" tvg-logo="http://top-logos.xyz/pt/24kitchen.png" group-title="PORTUGAL | CANAIS ABERTOS",24 Kitchen HD
+http://zzzip.lat:80/65689527/29278256/2341205
+#EXTINF:-1 tvg-id="CANALQ.pt" tvg-name="Canal  Q HD" tvg-logo="http://top-logos.xyz/pt/canalq.png" group-title="PORTUGAL | CANAIS ABERTOS",Canal  Q HD
+http://zzzip.lat:80/65689527/29278256/2341206
+#EXTINF:-1 tvg-id="Globo.pt" tvg-name="Globo Portugall HD" tvg-logo="http://top-logos.xyz/pt/tvglobo.png" group-title="PORTUGAL | CANAIS ABERTOS",Globo Portugall HD
+http://zzzip.lat:80/65689527/29278256/2341207
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="Rtp 1 FHD" tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1 FHD
+http://zzzip.lat:80/65689527/29278256/2341208
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="Rtp 1 HD" tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 1 HD
+http://zzzip.lat:80/65689527/29278256/2341209
+#EXTINF:-1 tvg-id="RTP2.pt" tvg-name="Rtp 2 FHD" tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2 FHD
+http://zzzip.lat:80/65689527/29278256/2341210
+#EXTINF:-1 tvg-id="RTP2.pt" tvg-name="Rtp 2 HD" tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp 2 HD
+http://zzzip.lat:80/65689527/29278256/2341211
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-name="Rtp Acores HD" tvg-logo="http://top-logos.xyz/pt/rtpacores.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Acores HD
+http://zzzip.lat:80/65689527/29278256/2341212
+#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-name="Rtp Africa HD" tvg-logo="http://top-logos.xyz/pt/rtpafrica.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Africa HD
+http://zzzip.lat:80/65689527/29278256/2341213
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-name="Rtp Madeira HD" tvg-logo="http://top-logos.xyz/pt/rtpmadeira.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Madeira HD
+http://zzzip.lat:80/65689527/29278256/2341214
+#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-name="Rtp Memória HD" tvg-logo="http://top-logos.xyz/pt/rtpmemoria.png" group-title="PORTUGAL | CANAIS ABERTOS",Rtp Memória HD
+http://zzzip.lat:80/65689527/29278256/2341215
+#EXTINF:-1 tvg-id="SICInternacional.pt@SD" tvg-name="Sic FHD" tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic FHD
+http://zzzip.lat:80/65689527/29278256/2341216
+#EXTINF:-1 tvg-id="SICInternacional.pt@SD" tvg-name="Sic HD" tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic HD
+http://zzzip.lat:80/65689527/29278256/2341217
+#EXTINF:-1 tvg-id="SICCaras.pt" tvg-name="Sic Caras HD" tvg-logo="http://top-logos.xyz/pt/siccaras.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Caras HD
+http://zzzip.lat:80/65689527/29278256/2341218
+#EXTINF:-1 tvg-id="SICk.pt" tvg-name="Sic K HD" tvg-logo="http://top-logos.xyz/pt/sick.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic K HD
+http://zzzip.lat:80/65689527/29278256/2341219
+#EXTINF:-1 tvg-id="SICMulher.pt" tvg-name="Sic Mulher FHD" tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher FHD
+http://zzzip.lat:80/65689527/29278256/2341220
+#EXTINF:-1 tvg-id="SICMulher.pt" tvg-name="Sic Mulher HD" tvg-logo="http://top-logos.xyz/pt/sicmulher.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Mulher HD
+http://zzzip.lat:80/65689527/29278256/2341221
+#EXTINF:-1 tvg-id="SICNovelas.pt" tvg-name="Sic Novelas HD" tvg-logo="https://i.ibb.co/WkXDJ1h/sicnovelas.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Novelas HD
+http://zzzip.lat:80/65689527/29278256/2341222
+#EXTINF:-1 tvg-id="SICRadical.pt" tvg-name="Sic Radical FHD" tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Radical FHD
+http://zzzip.lat:80/65689527/29278256/2341223
+#EXTINF:-1 tvg-id="SICRadical.pt" tvg-name="Sic Rdical HD" tvg-logo="http://top-logos.xyz/pt/sicradical.png" group-title="PORTUGAL | CANAIS ABERTOS",Sic Rdical HD
+http://zzzip.lat:80/65689527/29278256/2341224
+#EXTINF:-1 tvg-id="SICReplay.pt" tvg-name="Sic Replay HD" tvg-logo="https://i.imgur.com/RmZ1sDG.jpeg" group-title="PORTUGAL | CANAIS ABERTOS",Sic Replay HD
+http://zzzip.lat:80/65689527/29278256/2341225
+#EXTINF:-1 tvg-id="TVI.pt" tvg-name="Tvi FHD" tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi FHD
+http://zzzip.lat:80/65689527/29278256/2341226
+#EXTINF:-1 tvg-id="TVI.pt" tvg-name="Tvi HD" tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL | CANAIS ABERTOS",Tvi HD
+http://zzzip.lat:80/65689527/29278256/2341227
+#EXTINF:-1 tvg-id="AfroMusicPortugal.pt" tvg-name="Afro Music HD" tvg-logo="http://top-logos.xyz/pt/afromiosic.png" group-title="PORTUGAL | VARIEDADES",Afro Music HD
+http://zzzip.lat:80/65689527/29278256/2341229
+#EXTINF:-1 tvg-id="" tvg-name="Alma Lusa HD" tvg-logo="http://top-logos.xyz/pt/almalusa.png" group-title="PORTUGAL | VARIEDADES",Alma Lusa HD
+http://zzzip.lat:80/65689527/29278256/2341230
+#EXTINF:-1 tvg-id="AMCBreak.pt" tvg-name="Amc Break HD" tvg-logo="http://top-logos.xyz/pt/amcbreak.png" group-title="PORTUGAL | VARIEDADES",Amc Break HD
+http://zzzip.lat:80/65689527/29278256/2341231
+#EXTINF:-1 tvg-id="AMCCrime.pt" tvg-name="Amc Crime HD" tvg-logo="http://top-logos.xyz/pt/amccrime.png" group-title="PORTUGAL | VARIEDADES",Amc Crime HD
+http://zzzip.lat:80/65689527/29278256/2341232
+#EXTINF:-1 tvg-id="BBTVFR" tvg-name="Baby TV HD" tvg-logo="http://top-logos.xyz/pt/babytv.png" group-title="PORTUGAL | VARIEDADES",Baby TV HD
+http://zzzip.lat:80/65689527/29278256/2341233
+#EXTINF:-1 tvg-id="CacaePesca.pt" tvg-name="Caca e Pesca HD" tvg-logo="http://top-logos.xyz/pt/cacaepesca.png" group-title="PORTUGAL | VARIEDADES",Caca e Pesca HD
+http://zzzip.lat:80/65689527/29278256/2341234
+#EXTINF:-1 tvg-id="Cacavision.pt" tvg-name="Caçavision HD" tvg-logo="http://top-logos.xyz/pt/cacavision.png" group-title="PORTUGAL | VARIEDADES",Caçavision HD
+http://zzzip.lat:80/65689527/29278256/2341235
+#EXTINF:-1 tvg-id="CasaeCozinha.pt" tvg-name="Casa e Cozinha HD" tvg-logo="http://top-logos.xyz/pt/casaecozinha.png" group-title="PORTUGAL | VARIEDADES",Casa e Cozinha HD
+http://zzzip.lat:80/65689527/29278256/2341236
+#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-name="Discovery Channell HD" tvg-logo="http://top-logos.xyz/pt/discovery.png" group-title="PORTUGAL | VARIEDADES",Discovery Channell HD
+http://zzzip.lat:80/65689527/29278256/2341237
+#EXTINF:-1 tvg-id="DogTV.us" tvg-name="Dog TV HD" tvg-logo="http://top-logos.xyz/pt/dogtv.png" group-title="PORTUGAL | VARIEDADES",Dog TV HD
+http://zzzip.lat:80/65689527/29278256/2341238
+#EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="Food  Network HD" tvg-logo="http://top-logos.xyz/pt/food.png" group-title="PORTUGAL | VARIEDADES",Food  Network HD
+http://zzzip.lat:80/65689527/29278256/2341239
+#EXTINF:-1 tvg-id="History.br" tvg-name="History HD" tvg-logo="http://top-logos.xyz/pt/historia.png" group-title="PORTUGAL | VARIEDADES",History HD
+http://zzzip.lat:80/65689527/29278256/2341240
+#EXTINF:-1 tvg-id="Hollywood.pt" tvg-name="Hollyood HD" tvg-logo="http://top-logos.xyz/pt/canalhollywood.png" group-title="PORTUGAL | VARIEDADES",Hollyood HD
+http://zzzip.lat:80/65689527/29278256/2341241
+#EXTINF:-1 tvg-id="IDInvestigationDiscovery.pt" tvg-name="Id Iinvetigação Discovery HD" tvg-logo="http://top-logos.xyz/pt/id.png" group-title="PORTUGAL | VARIEDADES",Id Iinvetigação Discovery HD
+http://zzzip.lat:80/65689527/29278256/2341242
+#EXTINF:-1 tvg-id="MCMPOP.pt" tvg-name="Mcm Pop HD" tvg-logo="http://top-logos.xyz/pt/mcmpop.png" group-title="PORTUGAL | VARIEDADES",Mcm Pop HD
+http://zzzip.lat:80/65689527/29278256/2341243
+#EXTINF:-1 tvg-id="MCMTOP" tvg-name="Mcm Top HD" tvg-logo="http://top-logos.xyz/pt/mcmtop.png" group-title="PORTUGAL | VARIEDADES",Mcm Top HD
+http://zzzip.lat:80/65689527/29278256/2341244
+#EXTINF:-1 tvg-id="MTVLVHS" tvg-name="Mtv Live HD" tvg-logo="http://top-logos.xyz/pt/mtvlive.png" group-title="PORTUGAL | VARIEDADES",Mtv Live HD
+http://zzzip.lat:80/65689527/29278256/2341245
+#EXTINF:-1 tvg-id="MTVPortugal.pt" tvg-name="Mtv Portugal HD" tvg-logo="http://top-logos.xyz/pt/mtvportugal.png" group-title="PORTUGAL | VARIEDADES",Mtv Portugal HD
+http://zzzip.lat:80/65689527/29278256/2341246
+#EXTINF:-1 tvg-id="br#national-geographic-hd" tvg-name="Nat Geo HD" tvg-logo="http://top-logos.xyz/pt/nationalgeografic.png" group-title="PORTUGAL | VARIEDADES",Nat Geo HD
+http://zzzip.lat:80/65689527/29278256/2341247
+#EXTINF:-1 tvg-id="NGWNL" tvg-name="Nat Geo Wild HD" tvg-logo="http://top-logos.xyz/pt/nargeowild.png" group-title="PORTUGAL | VARIEDADES",Nat Geo Wild HD
+http://zzzip.lat:80/65689527/29278256/2341248
+#EXTINF:-1 tvg-id="Odisseia.pt" tvg-name="Odisseia HD" tvg-logo="http://top-logos.xyz/pt/odisseia.png" group-title="PORTUGAL | VARIEDADES",Odisseia HD
+http://zzzip.lat:80/65689527/29278256/2341249
+#EXTINF:-1 tvg-id="TLC.br" tvg-name="Tlc HD" tvg-logo="http://top-logos.xyz/pt/tlc.png" group-title="PORTUGAL | VARIEDADES",Tlc HD
+http://zzzip.lat:80/65689527/29278256/2341250
+#EXTINF:-1 tvg-id="TraceToca.pt" tvg-name="Trace  Toca HD" tvg-logo="http://top-logos.xyz/pt/tracetoca.png" group-title="PORTUGAL | VARIEDADES",Trace  Toca HD
+http://zzzip.lat:80/65689527/29278256/2341251
+#EXTINF:-1 tvg-id="TRCURSD" tvg-name="Trace Urban HD" tvg-logo="http://top-logos.xyz/pt/traceurban.png" group-title="PORTUGAL | VARIEDADES",Trace Urban HD
+http://zzzip.lat:80/65689527/29278256/2341252
+#EXTINF:-1 tvg-id="TRAVSAP" tvg-name="Travel Channell HD" tvg-logo="http://top-logos.xyz/pt/travel.png" group-title="PORTUGAL | VARIEDADES",Travel Channell HD
+http://zzzip.lat:80/65689527/29278256/2341253
+#EXTINF:-1 tvg-id="V+TVI.pt" tvg-name="V+ Tvi HD" tvg-logo="https://i.imgur.com/rTwu0fQ.png" group-title="PORTUGAL | VARIEDADES",V+ Tvi HD
+http://zzzip.lat:80/65689527/29278256/2341254
+#EXTINF:-1 tvg-id="ZAPViva.pt" tvg-name="Zap Viva HD" tvg-logo="http://top-logos.xyz/pt/zapvida.png" group-title="PORTUGAL | VARIEDADES",Zap Viva HD
+http://zzzip.lat:80/65689527/29278256/2341255
+#EXTINF:-1 tvg-id="TVCineAction.pt" tvg-name="Tv Cine Action HD" tvg-logo="http://top-logos.xyz/pt/tvcineaction.png" group-title="PORTUGAL | VARIEDADES",Tv Cine Action HD
+http://zzzip.lat:80/65689527/29278256/2341256
+#EXTINF:-1 tvg-id="TVCineEdition.pt" tvg-name="Tv Cine Edition HD" tvg-logo="http://top-logos.xyz/pt/tvcineedition.png" group-title="PORTUGAL | VARIEDADES",Tv Cine Edition HD
+http://zzzip.lat:80/65689527/29278256/2341257
+#EXTINF:-1 tvg-id="TVCineEmotion.pt" tvg-name="Tv Cine Emotion HD" tvg-logo="http://top-logos.xyz/pt/tvcineemotion.png" group-title="PORTUGAL | VARIEDADES",Tv Cine Emotion HD
+http://zzzip.lat:80/65689527/29278256/2341258
+#EXTINF:-1 tvg-id="TVCineTop.pt" tvg-name="Tv Cine Top HD" tvg-logo="http://top-logos.xyz/pt/tvcinetop.png" group-title="PORTUGAL | VARIEDADES",Tv Cine Top HD
+http://zzzip.lat:80/65689527/29278256/2341259
+#EXTINF:-1 tvg-id="8SPORT" tvg-name="Sport TV + FHD" tvg-logo="http://top-logos.xyz/pt/sportv.png" group-title="PORTUGAL | SPORT TV",Sport TV + FHD
+http://zzzip.lat:80/65689527/29278256/2341260
+#EXTINF:-1 tvg-id="8SPORT" tvg-name="Sport TV + HD" tvg-logo="http://top-logos.xyz/pt/sportv.png" group-title="PORTUGAL | SPORT TV",Sport TV + HD
+http://zzzip.lat:80/65689527/29278256/2341261
+#EXTINF:-1 tvg-id="SPORTTV1.pt" tvg-name="Sport TV 01 FHD" tvg-logo="http://top-logos.xyz/pt/sportv1.png" group-title="PORTUGAL | SPORT TV",Sport TV 01 FHD
+http://zzzip.lat:80/65689527/29278256/2341262
+#EXTINF:-1 tvg-id="SPORTTV1.pt" tvg-name="Sport TV 01 HD" tvg-logo="http://top-logos.xyz/pt/sportv1.png" group-title="PORTUGAL | SPORT TV",Sport TV 01 HD
+http://zzzip.lat:80/65689527/29278256/2341263
+#EXTINF:-1 tvg-id="SPORTTV2.pt" tvg-name="Sport TV 02 FHD" tvg-logo="http://top-logos.xyz/pt/sportv2.png" group-title="PORTUGAL | SPORT TV",Sport TV 02 FHD
+http://zzzip.lat:80/65689527/29278256/2341264
+#EXTINF:-1 tvg-id="SPORTTV2.pt" tvg-name="Sport TV 02 HD" tvg-logo="http://top-logos.xyz/pt/sportv2.png" group-title="PORTUGAL | SPORT TV",Sport TV 02 HD
+http://zzzip.lat:80/65689527/29278256/2341265
+#EXTINF:-1 tvg-id="SPORTTV3.pt" tvg-name="Sport TV 03 FHD" tvg-logo="http://top-logos.xyz/pt/sportv3.png" group-title="PORTUGAL | SPORT TV",Sport TV 03 FHD
+http://zzzip.lat:80/65689527/29278256/2341266
+#EXTINF:-1 tvg-id="SPORTTV3.pt" tvg-name="Sport TV 03 HD" tvg-logo="http://top-logos.xyz/pt/sportv3.png" group-title="PORTUGAL | SPORT TV",Sport TV 03 HD
+http://zzzip.lat:80/65689527/29278256/2341267
+#EXTINF:-1 tvg-id="SPORTTV4.pt" tvg-name="Sport TV 04 FHD" tvg-logo="http://top-logos.xyz/pt/sportv4.png" group-title="PORTUGAL | SPORT TV",Sport TV 04 FHD
+http://zzzip.lat:80/65689527/29278256/2341268
+#EXTINF:-1 tvg-id="SPORTTV4.pt" tvg-name="Sport TV 04 HD" tvg-logo="http://top-logos.xyz/pt/sportv4.png" group-title="PORTUGAL | SPORT TV",Sport TV 04 HD
+http://zzzip.lat:80/65689527/29278256/2341269
+#EXTINF:-1 tvg-id="SPORTTV5.pt" tvg-name="Sport TV 05 FHD" tvg-logo="http://top-logos.xyz/pt/sportv5.png" group-title="PORTUGAL | SPORT TV",Sport TV 05 FHD
+http://zzzip.lat:80/65689527/29278256/2341270
+#EXTINF:-1 tvg-id="SPORTTV5.pt" tvg-name="Sport TV 05 HD" tvg-logo="http://top-logos.xyz/pt/sportv5.png" group-title="PORTUGAL | SPORT TV",Sport TV 05 HD
+http://zzzip.lat:80/65689527/29278256/2341271
+#EXTINF:-1 tvg-id="SPORTTV6.pt" tvg-name="Sport TV 06 HD" tvg-logo="http://top-logos.xyz/pt/sportv6.png" group-title="PORTUGAL | SPORT TV",Sport TV 06 HD
+http://zzzip.lat:80/65689527/29278256/2341272
+#EXTINF:-1 tvg-id="ABolaTV.pt" tvg-name="Bola TV FHD" tvg-logo="http://top-logos.xyz/pt/abolatv.png" group-title="PORTUGAL | ESPORTES",Bola TV FHD
+http://zzzip.lat:80/65689527/29278256/2341273
+#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv  FHD" tvg-logo="https://i.imgur.com/LKgrMqx.png" group-title="PORTUGAL | ESPORTES",Btv  FHD
+http://zzzip.lat:80/65689527/29278256/2341274
+#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv HD" tvg-logo="http://top-logos.xyz/pt/benficatv.png" group-title="PORTUGAL | ESPORTES",Btv HD
+http://zzzip.lat:80/65689527/29278256/2341275
+#EXTINF:-1 tvg-id="" tvg-name="Btv Multicâmeras" tvg-logo="https://i.imgur.com/Cn7dt9w.png" group-title="PORTUGAL | ESPORTES",Btv Multicâmeras
+http://zzzip.lat:80/65689527/29278256/2341276
+#EXTINF:-1 tvg-id="CAN11" tvg-name="Canal 11 FHD" tvg-logo="http://top-logos.xyz/pt/canal11.png" group-title="PORTUGAL | ESPORTES",Canal 11 FHD
+http://zzzip.lat:80/65689527/29278256/2341277
+#EXTINF:-1 tvg-id="CAN11" tvg-name="Canal 11 HD" tvg-logo="http://top-logos.xyz/pt/canal11.png" group-title="PORTUGAL | ESPORTES",Canal 11 HD
+http://zzzip.lat:80/65689527/29278256/2341278
+#EXTINF:-1 tvg-id="DAZN1.pt" tvg-name="Dazn 01 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PORTUGAL | ESPORTES",Dazn 01 HD
+http://zzzip.lat:80/65689527/29278256/2341279
+#EXTINF:-1 tvg-id="DAZN2.pt" tvg-name="Dazn 02 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PORTUGAL | ESPORTES",Dazn 02 HD
+http://zzzip.lat:80/65689527/29278256/2341280
+#EXTINF:-1 tvg-id="DAZN3.pt" tvg-name="Dazn 03 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PORTUGAL | ESPORTES",Dazn 03 HD
+http://zzzip.lat:80/65689527/29278256/2341281
+#EXTINF:-1 tvg-id="DAZN4.pt" tvg-name="Dazn 04 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PORTUGAL | ESPORTES",Dazn 04 HD
+http://zzzip.lat:80/65689527/29278256/2341282
+#EXTINF:-1 tvg-id="DAZN5.pt" tvg-name="Dazn 05 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PORTUGAL | ESPORTES",Dazn 05 HD
+http://zzzip.lat:80/65689527/29278256/2341283
+#EXTINF:-1 tvg-id="Eurosport1.pt" tvg-name="Eurosport 01 FHD" tvg-logo="http://top-logos.xyz/pt/eurosport1.png" group-title="PORTUGAL | ESPORTES",Eurosport 01 FHD
+http://zzzip.lat:80/65689527/29278256/2341284
+#EXTINF:-1 tvg-id="Eurosport1.pt" tvg-name="Eurosport 01 HD" tvg-logo="http://top-logos.xyz/pt/eurosport1.png" group-title="PORTUGAL | ESPORTES",Eurosport 01 HD
+http://zzzip.lat:80/65689527/29278256/2341285
+#EXTINF:-1 tvg-id="Eurosport2.pt" tvg-name="Eurosport 02 HD" tvg-logo="http://top-logos.xyz/pt/eurosport2.png" group-title="PORTUGAL | ESPORTES",Eurosport 02 HD
+http://zzzip.lat:80/65689527/29278256/2341286
+#EXTINF:-1 tvg-id="FightNetwork.pt" tvg-name="Fight Network HD" tvg-logo="http://top-logos.xyz/pt/fightnetwork.png" group-title="PORTUGAL | ESPORTES",Fight Network HD
+http://zzzip.lat:80/65689527/29278256/2341287
+#EXTINF:-1 tvg-id="" tvg-name="Kombat Sport HD" tvg-logo="https://i.imgur.com/Vey9HWZ.png" group-title="PORTUGAL | ESPORTES",Kombat Sport HD
+http://zzzip.lat:80/65689527/29278256/2341288
+#EXTINF:-1 tvg-id="Motorvision.pt" tvg-name="Motorvision HD" tvg-logo="http://top-logos.xyz/pt/motorvision.png" group-title="PORTUGAL | ESPORTES",Motorvision HD
+http://zzzip.lat:80/65689527/29278256/2341289
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Pfc HD" tvg-logo="http://top-logos.xyz/pt/pfc.png" group-title="PORTUGAL | ESPORTES",Pfc HD
+http://zzzip.lat:80/65689527/29278256/2341290
+#EXTINF:-1 tvg-id="PortoCanal.pt" tvg-name="Porto Canal HD" tvg-logo="http://top-logos.xyz/pt/portocanal.png" group-title="PORTUGAL | ESPORTES",Porto Canal HD
+http://zzzip.lat:80/65689527/29278256/2341291
+#EXTINF:-1 tvg-id="" tvg-name="Rally Mania HD" tvg-logo="https://i.ibb.co/Q8KMFT2/Atj-Uwhtf-400x400.jpg" group-title="PORTUGAL | ESPORTES",Rally Mania HD
+http://zzzip.lat:80/65689527/29278256/2341292
+#EXTINF:-1 tvg-id="RMAD" tvg-name="Real Madrid TV HD" tvg-logo="http://top-logos.xyz/pt/realmadridtv.png" group-title="PORTUGAL | ESPORTES",Real Madrid TV HD
+http://zzzip.lat:80/65689527/29278256/2341293
+#EXTINF:-1 tvg-id="" tvg-name="Red Bull TV HD" tvg-logo="http://top-logos.xyz/pt/redbulltv.png" group-title="PORTUGAL | ESPORTES",Red Bull TV HD
+http://zzzip.lat:80/65689527/29278256/2341294
+#EXTINF:-1 tvg-id="SportingTV.pt" tvg-name="Sporting TV HD" tvg-logo="http://top-logos.xyz/pt/sportingtv.png" group-title="PORTUGAL | ESPORTES",Sporting TV HD
+http://zzzip.lat:80/65689527/29278256/2341295
+#EXTINF:-1 tvg-id="WWE" tvg-name="Wwe Network HD" tvg-logo="http://top-logos.xyz/pt/wwe.png" group-title="PORTUGAL | ESPORTES",Wwe Network HD
+http://zzzip.lat:80/65689527/29278256/2341296
