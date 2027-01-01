@@ -35,6 +35,14 @@
 <info>[COLOR red] Addon Ares Fast T.V Eventos [/COLOR]</info>
 <externallink>https://raw.githubusercontent.com/addonfenix01/addonaresbrasil/refs/heads/main/eventoshoje.xml</externallink>
 </channel>
+
+<channel>
+<name>[COLOR red] == [/COLOR]ADDON [COLOR orange] AR[/COLOR][COLOR pink]ES[/COLOR] [COLOR violet] FAST [/COLOR] FILMES 2027 [COLOR red] === [/COLOR]</name>
+<thumbnail>https://archive.org/download/aresfastfilmes/aresfastfilmes.jpg</thumbnail>
+<fanart>https://archive.org/download/aresfastfilmes/aresfastfilmes.jpg</fanart>
+<info>[COLOR red] Addon Ares Fast Filmes 2027 On [/COLOR]</info>
+<externallink>https://raw.githubusercontent.com/addonfenix01/addonaresbrasil/refs/heads/main/filmes2027.xml</externallink>
+</channel>
    
 <channel>
 <name>[COLOR red] == [/COLOR]ADDON [COLOR orange] AR[/COLOR][COLOR pink]ES[/COLOR] [COLOR violet] FAST [/COLOR] FILMES 01 [COLOR red] === [/COLOR]</name>
